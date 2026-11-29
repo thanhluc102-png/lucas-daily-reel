@@ -1,8 +1,8 @@
-- Dữ liệu gần như chưa phân hóa: mọi video đều 1 comment (có thể là comment seed), 0–1 reaction, 0 share. Chênh lệch 3 và 4 điểm chỉ do 1 reaction nên chưa đủ để kết luận chắc chắn. Coi các gợi ý dưới đây là giả thuyết cần A/B test, đừng xem là luật.
-- Ưu tiên hook nêu nỗi đau cụ thể, có hậu quả rõ ràng, ví dụ "Balo rẻ làm xước MacBook mỗi ngày mà bạn không để ý 😬" hay "Ra đường mà phải mang ba cục sạc? 😮‍💨". Nhóm này nhỉnh hơn hook liệt kê tính năng chung chung.
-- Nếu hook theo tính năng thì chọn tính năng nhìn thấy được, có con số hoặc hành động: "túi khí 4 góc", "xoay 360 độ", "áp vào là hít ngay". Tránh thông số khô khan như "64,9g" hay "chứa được những gì".
-- Câu hỏi chạm thói quen xấu (pin hết sau 2 ngày, phải mang 3 cục sạc) nên đi kèm emoji cảm xúc như 😬 hoặc 😮‍💨, thay vì emoji minh họa đồ vật như 🔌 hoặc 🖱️.
-- Tránh hook mở đầu bằng "Mua… là có luôn…", "Mở ra xem…", "Đi học, đi họp…" vì nghe như quảng cáo, thiếu xung đột.
-- Chưa có video nào được share, nên cần thêm yếu tố đáng chia sẻ: mẹo hữu ích, so sánh trước/sau, hoặc "tag đứa bạn hay quên cáp sạc".
-- Cuối caption luôn có CTA kéo comment thật, ví dụ một câu hỏi lựa chọn "Bạn chọn màu nào?" hay "Bạn đang mang mấy cục sạc?", để có tín hiệu thật thay vì chỉ 1 comment.
-- Mỗi hook chỉ một ý, dưới 12 từ, đặt vấn đề trước rồi mới nói sản phẩm. Thử 2 biến thể hook cho cùng một sản phẩm để có dữ liệu so sánh.
+- **Lưu ý dữ liệu:** Chênh lệch chỉ 3–4 điểm, chưa có share nào, mỗi bài đúng 1 comment (có thể là comment ghim của page). Chưa đủ tín hiệu, chỉ coi đây là xu hướng sơ bộ và tiếp tục test A/B.
+- **Hook nhỉnh hơn:** Nêu nỗi đau đời thường dễ đồng cảm, dạng câu hỏi ngắn kèm 1 emoji. Ví dụ: "Ra đường mà phải mang ba cục sạc? 😮‍💨", "Pin bàn phím cơ hết sau 2 ngày? ⌨️".
+- **Hook "hậu quả ngầm" cũng tốt:** Chỉ ra tác hại người xem chưa nhận ra. Ví dụ: "Balo rẻ làm xước MacBook mỗi ngày mà bạn không để ý 😬". Nên dùng nhiều hơn.
+- **Hook tính năng có hành động trực quan:** Ưu tiên tính năng nhìn là hiểu ngay như "xoay 360 độ", "áp vào là hít", "túi khí 4 góc". Tránh tính năng cần giải thích như "biến CarPlay có dây thành không dây", "vân dệt + từ tính".
+- **Hạn chế mở bằng thông số khô:** Các con số như 64,9g, 16 inch, 180°, 30 giây đều kém. Nếu dùng số, hãy gắn vào lợi ích cảm nhận được. Ví dụ: "nhẹ hơn quả trứng mà sạc nổi MacBook".
+- **Balo:** Đã đăng 5 bài, chỉ bài đánh vào nỗi sợ hỏng MacBook là nhỉnh hơn. Các góc "chứa được gì", "mở 180°", "chống mưa" đều kém. Hãy đổi sang góc bảo vệ thiết bị đắt tiền.
+- **Câu chữ:** Mỗi hook dưới 12 từ, nói thẳng với "bạn", và chỉ chứa một ý duy nhất.
+- **Kích tương tác (đang bằng 0 share):** Cuối caption luôn có lời kêu gọi hành động cụ thể. Ví dụ: "Tag đứa hay quên sạc", "Comment 'MUỐN' để nhận giá", "Share cho team văn phòng".
