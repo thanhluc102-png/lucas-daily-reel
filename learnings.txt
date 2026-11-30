@@ -1,8 +1,7 @@
-- Dữ liệu chưa đủ để kết luận: mọi video đều 1 comment (có thể là comment của chính page), 0 share, chênh lệch chỉ 1 reaction. Coi các gợi ý dưới đây là giả thuyết cần A/B test, không phải quy luật.
-- Ưu tiên hook khoe một tính năng vật lý cụ thể, nhìn thấy ngay trên hình, viết dạng câu khẳng định "Cái X này + làm được Y!". Ví dụ: "túi khí 4 góc", "xoay 360 độ", "áp vào là hít". 3/4 video điểm cao nhất theo kiểu này.
-- Hook câu hỏi về nỗi đau chỉ hiệu quả khi tình huống đời thường và đếm được (ví dụ "phải mang ba cục sạc?"). Tránh câu hỏi chung chung hoặc dọa ("mưa bất chợt…", "không có ngăn chống sốc?").
-- Nhóm sản phẩm nhích hơn: ốp điện thoại, phụ kiện iPad từ tính, sạc ô tô, sạc đa năng. Balo, CarPlay không dây và dock chưa có tín hiệu.
-- Tránh hook nặng thông số kỹ thuật (ví dụ "64,9g", "16 inch") hoặc mô tả chất liệu ("vân dệt"). Hãy chuyển sang lợi ích nhìn thấy được trong 1 giây.
-- Để kéo share: thêm CTA tag bạn hoặc gửi cho người cần, như "Tag đứa hay quên cáp". Hiện chưa video nào có share.
-- Để kéo comment thật: kết reel bằng câu hỏi lựa chọn, ví dụ "Bạn chọn màu nào?" hoặc "Xe bạn dùng CarPlay chưa?".
-- Hook ngắn, 6–10 chữ, tối đa 1 emoji. Mỗi đợt test 2 biến thể (khoe tính năng và nỗi đau) trên cùng sản phẩm để có dữ liệu so sánh thật.
+- Dữ liệu rất mỏng (Score chỉ 3–5, Shares đều 0, Comments luôn là 1), nên đây chỉ là xu hướng sơ bộ; cần thử A/B thêm trước khi chốt.
+- Ưu tiên chủ đề "gom nhiều thiết bị về một món", vì đây là nhóm duy nhất lặp lại kết quả tốt ("Bốn thiết bị, sạc chung một cục!" có Score cao nhất là 5, "ba cục sạc" được 4).
+- Hook dạng câu khẳng định khoe một tính năng vật lý cụ thể, nhìn thấy ngay, có số liệu, rồi kết bằng "!" thường nhỉnh hơn (ví dụ: túi khí 4 góc, xoay 360 độ, hít từ tính không cần kẹp).
+- Con số trong hook phải gắn với lợi ích dễ hình dung (4 thiết bị, 360°, 4 góc). Tránh thông số khô như "64,9g", không tạo thêm tương tác.
+- Hạn chế hook câu hỏi gợi nỗi đau chung chung (mưa ướt laptop, dây sạc rối, bàn phím ảo mỏi tay), vì hầu hết chỉ đạt mức sàn. Nếu dùng câu hỏi, nỗi đau phải thật cụ thể và đời thường, kiểu "phải mang ba cục sạc?".
+- Nhóm balo, bàn phím, chuột và giá kê đang kém nhất (đều Score 3). Cần đổi góc kể: dùng tính năng gây bất ngờ thay cho mô tả công dụng thông thường.
+- Shares đang bằng 0 trên toàn bộ video. Nên thêm CTA khuyến khích tag hoặc chia sẻ ở cuối reel (ví dụ: "Tag đứa bạn hay quên sạc") và đặt câu hỏi mở để kéo comment thật.
