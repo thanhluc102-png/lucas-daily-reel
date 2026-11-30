@@ -1,8 +1,8 @@
-- **Lưu ý dữ liệu:** Chênh lệch chỉ 3–4 điểm, chưa có share nào, mỗi bài đúng 1 comment (có thể là comment ghim của page). Chưa đủ tín hiệu, chỉ coi đây là xu hướng sơ bộ và tiếp tục test A/B.
-- **Hook nhỉnh hơn:** Nêu nỗi đau đời thường dễ đồng cảm, dạng câu hỏi ngắn kèm 1 emoji. Ví dụ: "Ra đường mà phải mang ba cục sạc? 😮‍💨", "Pin bàn phím cơ hết sau 2 ngày? ⌨️".
-- **Hook "hậu quả ngầm" cũng tốt:** Chỉ ra tác hại người xem chưa nhận ra. Ví dụ: "Balo rẻ làm xước MacBook mỗi ngày mà bạn không để ý 😬". Nên dùng nhiều hơn.
-- **Hook tính năng có hành động trực quan:** Ưu tiên tính năng nhìn là hiểu ngay như "xoay 360 độ", "áp vào là hít", "túi khí 4 góc". Tránh tính năng cần giải thích như "biến CarPlay có dây thành không dây", "vân dệt + từ tính".
-- **Hạn chế mở bằng thông số khô:** Các con số như 64,9g, 16 inch, 180°, 30 giây đều kém. Nếu dùng số, hãy gắn vào lợi ích cảm nhận được. Ví dụ: "nhẹ hơn quả trứng mà sạc nổi MacBook".
-- **Balo:** Đã đăng 5 bài, chỉ bài đánh vào nỗi sợ hỏng MacBook là nhỉnh hơn. Các góc "chứa được gì", "mở 180°", "chống mưa" đều kém. Hãy đổi sang góc bảo vệ thiết bị đắt tiền.
-- **Câu chữ:** Mỗi hook dưới 12 từ, nói thẳng với "bạn", và chỉ chứa một ý duy nhất.
-- **Kích tương tác (đang bằng 0 share):** Cuối caption luôn có lời kêu gọi hành động cụ thể. Ví dụ: "Tag đứa hay quên sạc", "Comment 'MUỐN' để nhận giá", "Share cho team văn phòng".
+- Dữ liệu chưa đủ để kết luận: mọi video đều 1 comment (có thể là comment của chính page), 0 share, chênh lệch chỉ 1 reaction. Coi các gợi ý dưới đây là giả thuyết cần A/B test, không phải quy luật.
+- Ưu tiên hook khoe một tính năng vật lý cụ thể, nhìn thấy ngay trên hình, viết dạng câu khẳng định "Cái X này + làm được Y!". Ví dụ: "túi khí 4 góc", "xoay 360 độ", "áp vào là hít". 3/4 video điểm cao nhất theo kiểu này.
+- Hook câu hỏi về nỗi đau chỉ hiệu quả khi tình huống đời thường và đếm được (ví dụ "phải mang ba cục sạc?"). Tránh câu hỏi chung chung hoặc dọa ("mưa bất chợt…", "không có ngăn chống sốc?").
+- Nhóm sản phẩm nhích hơn: ốp điện thoại, phụ kiện iPad từ tính, sạc ô tô, sạc đa năng. Balo, CarPlay không dây và dock chưa có tín hiệu.
+- Tránh hook nặng thông số kỹ thuật (ví dụ "64,9g", "16 inch") hoặc mô tả chất liệu ("vân dệt"). Hãy chuyển sang lợi ích nhìn thấy được trong 1 giây.
+- Để kéo share: thêm CTA tag bạn hoặc gửi cho người cần, như "Tag đứa hay quên cáp". Hiện chưa video nào có share.
+- Để kéo comment thật: kết reel bằng câu hỏi lựa chọn, ví dụ "Bạn chọn màu nào?" hoặc "Xe bạn dùng CarPlay chưa?".
+- Hook ngắn, 6–10 chữ, tối đa 1 emoji. Mỗi đợt test 2 biến thể (khoe tính năng và nỗi đau) trên cùng sản phẩm để có dữ liệu so sánh thật.
