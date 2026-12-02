@@ -1,7 +1,8 @@
-- Dữ liệu rất mỏng (Score chỉ 3–5, Shares đều 0, Comments luôn là 1), nên đây chỉ là xu hướng sơ bộ; cần thử A/B thêm trước khi chốt.
-- Ưu tiên chủ đề "gom nhiều thiết bị về một món", vì đây là nhóm duy nhất lặp lại kết quả tốt ("Bốn thiết bị, sạc chung một cục!" có Score cao nhất là 5, "ba cục sạc" được 4).
-- Hook dạng câu khẳng định khoe một tính năng vật lý cụ thể, nhìn thấy ngay, có số liệu, rồi kết bằng "!" thường nhỉnh hơn (ví dụ: túi khí 4 góc, xoay 360 độ, hít từ tính không cần kẹp).
-- Con số trong hook phải gắn với lợi ích dễ hình dung (4 thiết bị, 360°, 4 góc). Tránh thông số khô như "64,9g", không tạo thêm tương tác.
-- Hạn chế hook câu hỏi gợi nỗi đau chung chung (mưa ướt laptop, dây sạc rối, bàn phím ảo mỏi tay), vì hầu hết chỉ đạt mức sàn. Nếu dùng câu hỏi, nỗi đau phải thật cụ thể và đời thường, kiểu "phải mang ba cục sạc?".
-- Nhóm balo, bàn phím, chuột và giá kê đang kém nhất (đều Score 3). Cần đổi góc kể: dùng tính năng gây bất ngờ thay cho mô tả công dụng thông thường.
-- Shares đang bằng 0 trên toàn bộ video. Nên thêm CTA khuyến khích tag hoặc chia sẻ ở cuối reel (ví dụ: "Tag đứa bạn hay quên sạc") và đặt câu hỏi mở để kéo comment thật.
+- **Ưu tiên chủ đề "gom gọn / gộp nhiều thành một"**: hai hook điểm cao nhất là "Phụ kiện lặt vặt, gom vào đây cho gọn!" (8) và "Bốn thiết bị, sạc chung một cục!" (5). Nhấn vào lợi ích giảm bừa bộn, bớt đồ phải mang.
+- **Dùng câu khẳng định ngắn, kết bằng dấu "!"**: nêu thẳng một lợi ích cụ thể, dễ hình dung, như "hít ngay, không cần kẹp", "xoay 360 độ", "túi khí 4 góc". Kiểu này đạt 4-8 điểm.
+- **Hạn chế hook dạng câu hỏi nỗi đau kèm emoji** (😤 😬 🌧️ 🔌 👀): gần như đều chỉ đạt 3 điểm. Nếu dùng câu hỏi, gắn với con số quen thuộc như "ba cục sạc".
+- **Tránh mở đầu bằng thông số kỹ thuật hoặc chi tiết chất liệu** (64,9g, 16 inch, vân dệt, 180°). Hãy dịch thông số thành lợi ích đời thường.
+- **Tránh sản phẩm hoặc tình huống ngách** (CarPlay không dây, bàn phím Mac/Windows, chuột 3 thiết bị). Chọn phụ kiện ai cũng dùng: sạc, ốp, túi đựng, giá đỡ.
+- **Không lặp lại cùng một góc hook**: hai hook về mưa ướt laptop đều chỉ đạt 3 điểm. Mỗi reel cần một ý mới.
+- **Chưa có reel nào có share**: thêm lý do để chia sẻ như mẹo xếp đồ, "tag đứa hay mất dây sạc", hoặc so sánh trước/sau.
+- **Lưu ý khi đọc dữ liệu**: chênh lệch điểm rất nhỏ (3-8), và mọi reel đều có đúng 1 comment, nhiều khả năng là comment của page. Vì vậy các quy tắc trên chỉ là giả thuyết, cần A/B test thêm trước khi chốt.
