@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng: chênh lệch chỉ 1–3 reaction, và gần như mọi video đều có đúng 1 comment (khả năng là comment ghim của page). Hãy coi các quy tắc dưới đây là giả thuyết để thử nghiệm, chưa phải kết luận chắc chắn.
-- Ưu tiên hook kiểu "gom gọn / dọn bừa bộn" (túi, hộp đựng phụ kiện). Đây là kiểu tốt nhất: "Phụ kiện lặt vặt, gom vào đây cho gọn!" đạt 9 điểm và có comment thật.
-- Ưu tiên hook kiểu "nhiều thành một": sạc nhiều thiết bị bằng một cục, giảm đồ mang theo. Ví dụ "Bốn thiết bị, sạc chung một cục!" (5 điểm), "Ra đường mà phải mang ba cục sạc?" (4 điểm).
-- Viết câu khẳng định ngắn, kèm con số cụ thể và lợi ích nhìn thấy ngay (xoay 360°, hít từ tính không cần kẹp). Kiểu này nhỉnh hơn câu hỏi đánh vào nỗi sợ.
-- Tránh hook nặng thông số kỹ thuật, ví dụ "64,9g sạc nổi MacBook". Tránh hook về tương thích hệ điều hành như "Mac lẫn Windows". Cả hai kiểu đều chỉ đạt điểm sàn.
-- Hạn chế câu hỏi kịch tính kèm emoji (😬, 🔋, 🔌): đa số chỉ đạt điểm sàn. Nếu dùng, nỗi đau phải đời thường và rõ ràng, như "đang đi thì mưa".
-- Chưa video nào có share. Mỗi reel nên kết bằng một lời kêu gọi chia sẻ hoặc tag bạn, ví dụ "Tag đứa hay để dây sạc rối", "Gửi cho người hay quên cáp".
-- Kết bằng một câu hỏi dễ trả lời để kéo comment thật, ví dụ "Túi bạn đang có mấy cục sạc?". Cách này giúp không còn phụ thuộc vào comment của page.
+- Dữ liệu còn rất mỏng (hầu hết Score=3, Shares=0 ở mọi video) nên chỉ coi là xu hướng sơ bộ; tiếp tục test nhiều biến thể.
+- Ưu tiên hook về sự gọn gàng, tiện lợi đời thường, đánh vào nỗi bừa bộn ai cũng gặp (top 1: "Phụ kiện lặt vặt, gom vào đây cho gọn!", Score=9).
+- Hook "nhiều thành một" hiệu quả thứ hai: nêu con số thiết bị cụ thể và lợi ích gộp (ví dụ "Bốn thiết bị, sạc chung một cục!").
+- Câu ngắn, khẳng định, có hành động trực quan (xoay 360°, hít từ tính) nhỉnh hơn câu hỏi nỗi đau chung chung; nếu dùng câu hỏi, phải gắn với tình huống cụ thể, quen thuộc.
+- Tránh mở đầu bằng thông số kỹ thuật khô khan (64,9g, 16 inch) và sản phẩm quá ngách (CarPlay không dây, găng vẽ, bàn phím Mac/Windows); nếu bán, hãy quy đổi thông số thành lợi ích đời thường.
+- Chưa video nào có share: cuối reel cần lời kêu gọi chia sẻ rõ ràng, ví dụ "Tag đứa bạn hay quên cáp", "Gửi cho người hay đi công tác".
+- Kích thích bình luận thật bằng câu hỏi chọn lựa hoặc đếm ("Bàn bạn đang có mấy cục sạc? Comment số!") thay vì chỉ giới thiệu sản phẩm.
+- Emoji không tạo khác biệt rõ rệt, chỉ dùng tối đa 1 emoji và không lạm dụng.
