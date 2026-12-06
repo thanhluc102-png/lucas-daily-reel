@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng (hầu hết Score=3, Shares=0 ở mọi video) nên chỉ coi là xu hướng sơ bộ; tiếp tục test nhiều biến thể.
-- Ưu tiên hook về sự gọn gàng, tiện lợi đời thường, đánh vào nỗi bừa bộn ai cũng gặp (top 1: "Phụ kiện lặt vặt, gom vào đây cho gọn!", Score=9).
-- Hook "nhiều thành một" hiệu quả thứ hai: nêu con số thiết bị cụ thể và lợi ích gộp (ví dụ "Bốn thiết bị, sạc chung một cục!").
-- Câu ngắn, khẳng định, có hành động trực quan (xoay 360°, hít từ tính) nhỉnh hơn câu hỏi nỗi đau chung chung; nếu dùng câu hỏi, phải gắn với tình huống cụ thể, quen thuộc.
-- Tránh mở đầu bằng thông số kỹ thuật khô khan (64,9g, 16 inch) và sản phẩm quá ngách (CarPlay không dây, găng vẽ, bàn phím Mac/Windows); nếu bán, hãy quy đổi thông số thành lợi ích đời thường.
-- Chưa video nào có share: cuối reel cần lời kêu gọi chia sẻ rõ ràng, ví dụ "Tag đứa bạn hay quên cáp", "Gửi cho người hay đi công tác".
-- Kích thích bình luận thật bằng câu hỏi chọn lựa hoặc đếm ("Bàn bạn đang có mấy cục sạc? Comment số!") thay vì chỉ giới thiệu sản phẩm.
-- Emoji không tạo khác biệt rõ rệt, chỉ dùng tối đa 1 emoji và không lạm dụng.
+- **Ưu tiên chủ đề "gom gọn, bớt lộn xộn":** hook tốt nhất là "Phụ kiện lặt vặt, gom vào đây cho gọn!" (Score 9, gấp 3 lần mức chung). Nên khai thác túi đựng phụ kiện, sạc đa năng và cảnh bàn làm việc hay đầu giường bừa bộn.
+- **Nhóm "nhiều thiết bị, một cục sạc" xếp thứ hai (Score 5):** ví dụ "Bốn thiết bị, sạc chung một cục!" và "Đầu giường bạn đang có mấy cục sạc?". Hook nên nêu con số cụ thể, dễ hình dung, như "4 thiết bị", "3 cục sạc".
+- **Câu hỏi chạm thói quen hằng ngày ăn hơn câu hỏi gây lo sợ:** "Đầu giường bạn có mấy cục sạc?" hiệu quả hơn "Hộ chiếu, tiền, MacBook để chung một ngăn? 😬" (Score 3). Nên hỏi về điều người xem đang làm mỗi ngày, tránh dọa rủi ro hiếm gặp.
+- **Tránh hook khoe thông số hay tính năng kỹ thuật:** các hook như "64,9g sạc nổi MacBook", "có quạt tản nhiệt", "xoay được cả vòng", "gập làm ba" đều chỉ đạt điểm sàn 3. Hãy đổi tính năng thành lợi ích, ví dụ "Bỏ túi quần vẫn sạc được MacBook".
+- **Hạn chế sản phẩm ngách ít người dùng:** CarPlay không dây, bàn phím Mac/Windows, găng vẽ iPad, giá đỡ ốp bếp đều chỉ đạt điểm sàn. Nếu vẫn đăng, hook phải nói tới nỗi đau chung, đừng nhắc tên công nghệ.
+- **Tình huống cụ thể giúp tăng nhẹ tương tác:** "Đang đi thì mưa…" (Score 4) tốt hơn "Mưa bất chợt…" (Score 3), và "Áp lưng iPad vào là hít ngay" (Score 4) cũng cho thấy hành động dễ hình dung. Nên viết theo kiểu cảnh đời thực kèm động từ hành động.
+- **Chưa video nào có share:** cuối reel nên thêm lời kêu gọi chia sẻ dễ làm, như "Tag đứa bạn có cái bàn bừa nhất", "Gửi cho người hay quên cáp sạc", để khơi động lực chia sẻ.
+- **Lưu ý về độ tin cậy:** 16/20 video chỉ có khoảng 1 comment, có thể là comment của chính page, nên tín hiệu còn rất yếu. Hãy thử A/B 2–3 hook cho cùng một sản phẩm trước khi chốt công thức.
