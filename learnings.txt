@@ -1,8 +1,8 @@
-- **Lưu ý dữ liệu:** Mẫu rất nhỏ, chênh lệch chỉ 0–3 reaction và gần như bài nào cũng đúng 1 comment (có thể do page tự comment). Chưa bài nào có share. Coi các điểm dưới đây là giả thuyết cần A/B test, chưa phải quy luật chắc chắn.
-- **Ưu tiên chủ đề "gom gọn, bớt lộn xộn":** Hook cao nhất là "Phụ kiện lặt vặt, gom vào đây cho gọn!" (9 điểm). Tiếp theo là nhóm "nhiều thiết bị, một cục sạc": "Bốn thiết bị, sạc chung một cục!" và "Đầu giường bạn đang có mấy cục sạc?" (5 điểm). Hãy đánh vào sự bừa bộn quen thuộc hằng ngày như dây nhợ, nhiều cục sạc, đồ lặt vặt.
-- **Viết hook ngắn, khẳng định lợi ích ngay:** Dạng 5–8 chữ, nói thẳng kết quả ("gom cho gọn", "sạc chung một cục", "hít ngay, không cần kẹp"). Đây là mẫu chung của các bài đạt 4–9 điểm.
-- **Dùng câu hỏi gợi cảnh đời thường mà người xem tự soi lại mình:** Ví dụ "Đầu giường bạn đang có mấy cục sạc?". Câu hỏi nên mở, dễ trả lời bằng comment, thay vì hù dọa rủi ro.
-- **Tránh hook thông số kỹ thuật khô:** Các hook như "64,9g", "16 inch", "xoay cả vòng", "gập làm ba", "Mac lẫn Windows", "CarPlay không dây" đều chỉ đạt 3 điểm. Nếu cần nhắc thông số, hãy chuyển thành lợi ích cảm nhận được.
-- **Hạn chế hook gây lo lắng hoặc tình huống hiếm:** Các tình huống như mưa ướt laptop, hộ chiếu chung ngăn, quên cáp, ổ cắm chỉ có một đều đạt 3–4 điểm, không hơn hook lợi ích. Emoji 😬🌧️🔋 cũng không giúp tăng tương tác.
-- **Mỗi reel cần thêm CTA kéo comment và share rõ ràng:** Ví dụ "Tag đứa bạn có cái đầu giường y chang", "Comment số cục sạc nhà bạn". Share đang bằng 0 nên cần lời kêu gọi chia sẻ cụ thể.
-- **Test lại cùng một chủ đề với nhiều biến thể hook:** Nhắm vào nhóm sản phẩm túi đựng phụ kiện và sạc đa cổng để xác nhận xu hướng trước khi nhân rộng.
+- **Dữ liệu còn rất mỏng**: điểm chỉ dao động 3–9, Shares đều bằng 0 và hầu hết bài chỉ có 1 comment (có thể là comment của chính page). Coi các kết luận dưới đây là xu hướng tạm thời và cần test thêm.
+- **Ưu tiên chủ đề "gom gọn, nhiều thành một"**, nhóm duy nhất có tín hiệu tốt hơn mức nền: "Phụ kiện lặt vặt, gom vào đây cho gọn!" (9), "Bốn thiết bị, sạc chung một cục!" (5), "Đầu giường bạn đang có mấy cục sạc?" (5). Nên đẩy túi đựng phụ kiện, sạc đa cổng, đế sạc nhiều thiết bị.
+- **Hook nên chạm vào sự bừa bộn hằng ngày mà ai cũng gặp** (đầu giường, balo, mang nhiều cục sạc) thay vì tình huống ngách như CarPlay, hộ chiếu đi công tác hay màn hình chói nắng.
+- **Câu hỏi khiến người xem tự soi lại mình** ("bạn đang có mấy…?") có vẻ tốt hơn câu hỏi nỗi sợ chung chung. Hai hook về mưa ướt laptop chỉ đạt 3–4.
+- **Tránh hook khoe thông số hoặc tính năng khô** ("64,9g", "xoay được cả vòng", "gập làm ba", "vân dệt"), vì đều chỉ đạt điểm nền 3. Nếu nhắc tính năng, hãy gắn nó với lợi ích cụ thể ("áp vào là hít, khỏi kẹp" đạt 4).
+- **Viết ngắn, khẳng định, có con số dễ hình dung** ("Bốn thiết bị – một cục"). Emoji không tạo khác biệt rõ, chỉ dùng tối đa 1 cái.
+- **Share đang bằng 0 nên cần thêm CTA kích chia sẻ hoặc tag** ở cuối caption, ví dụ "Tag đứa bạn có cái đầu giường y chang 👇" hoặc "Gửi cho người hay quên dây sạc".
+- **Kích comment bằng câu hỏi trả lời bằng số hoặc lựa chọn** ("Bạn đang có mấy cục sạc? Comment số!"), để comment đến từ khách thật chứ không chỉ từ page.
