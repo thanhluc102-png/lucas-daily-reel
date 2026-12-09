@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng: hầu hết video chỉ có 1 comment (có thể là comment ghim của page) và chưa video nào có share. Hãy coi các nhận định dưới đây là xu hướng tạm thời, cần thử tiếp để xác nhận.
-- Ưu tiên chủ đề "gom gọn, bớt bừa bộn" vì đây là chủ đề duy nhất vượt trội: "Phụ kiện lặt vặt, gom vào đây cho gọn!" đạt Score 9. Nên làm tiếp túi hoặc hộp đựng phụ kiện, organizer.
-- Nhóm thứ hai đáng làm là sạc đa thiết bị hoặc giảm số cục sạc (Score 5). Hook nên nói lợi ích gộp ("Bốn thiết bị, một cục") hoặc hỏi về cảnh quen thuộc ("Đầu giường bạn có mấy cục sạc?").
-- Hook nên vẽ một tình huống đời thường cụ thể, người xem thấy ngay mình trong đó ("Đang đi thì mưa…", "ngồi cạnh cửa sổ…"). Tránh mở bằng câu chung chung hoặc dọa dẫm ("Hộ chiếu, tiền, MacBook… 😬").
-- Tránh hook khoe thông số hay tính năng cơ học như "64,9g", "xoay cả vòng", "gập làm ba", "hít từ tính" (đều chỉ Score 3). Nếu buộc phải nêu thông số, hãy đổi thành lợi ích cảm nhận được.
-- Hạn chế sản phẩm ngách hoặc ít người dùng như CarPlay không dây, bút cảm ứng, giá đỡ đa bề mặt, đồ đi công tác. Nếu vẫn làm thì gắn vào nỗi đau phổ thông.
-- Để kéo share, cuối reel thêm lời kêu gọi cụ thể như "Tag đứa bạn có cái bàn bừa nhất" hoặc "Gửi cho người hay quên sạc". Để kéo comment, đặt một câu hỏi dễ trả lời bằng con số hoặc lựa chọn ("Bạn đang có mấy cục sạc? Comment số").
-- Giữ hook ngắn (8–12 chữ) với tối đa 1 emoji. Dạng câu hỏi tình huống và dạng câu khẳng định lợi ích đều dùng được, nhưng nội dung phải gần gũi thì mới hiệu quả.
+- **Dữ liệu còn rất mỏng:** hầu hết bài chỉ có 1 comment (có thể là comment ghim của page) và chênh lệch chỉ 1–3 reaction. Coi các quy tắc dưới đây là giả thuyết cần A/B test thêm, chưa phải kết luận chắc chắn.
+- **Ưu tiên chủ đề "dọn gọn, gom về một":** túi đựng phụ kiện ("Phụ kiện lặt vặt, gom vào đây cho gọn!", Score 9) và sạc đa thiết bị ("Bốn thiết bị, sạc chung một cục!", Score 5) là nhóm duy nhất vượt trội. Hãy đánh vào nỗi bực bừa bộn, dây nhợ lỉnh kỉnh hằng ngày.
+- **Hook nên ngắn (≤8–9 từ), nói thẳng lợi ích cuối cùng** (gọn, chung một cục) thay vì mô tả tính năng. Câu khẳng định, kết bằng "!" và không emoji đang có kết quả tốt nhất.
+- **Câu hỏi chỉ hiệu quả khi gợi đúng cảnh quen thuộc, cụ thể** ("Đầu giường bạn đang có mấy cục sạc?", "Đang đi thì mưa, laptop có ướt không?"). Tránh câu hỏi chung chung, giả định xa (công tác, hộ chiếu, quên cáp).
+- **Tránh hook thuần thông số, cơ chế:** vân dệt/từ tính, xoay 360 độ, gập làm ba, chỉnh góc nghiêng, đặt tay lên màn hình. Nhóm này đều đứng đáy (Score 3).
+- **Tránh liệt kê nhiều món hoặc giọng than vãn dài** ("Ba cục sạc, ba sợi dây cho iPhone, Watch, AirPods? 😩", "Hộ chiếu, tiền, MacBook…"). Tránh cả kiểu câu cửa miệng "Có thật 👀".
+- **Hook có yếu tố bất ngờ về hình dạng** ("Nhìn như chiếc đèn, mà lại là bộ sạc!") nhích nhẹ, đáng thử tiếp kèm cảnh quay lộ diện sản phẩm.
+- **Chưa có bài nào được share:** thêm CTA nhẹ như "Tag đứa bạn bàn bừa nhất" hoặc "Lưu lại trước chuyến đi" ở cuối caption để kích comment và share.

@@ -3485,10 +3485,10 @@
     "hook": "Nhìn như chiếc đèn, mà lại là bộ sạc!",
     "publish_time": "2026-12-08T11:17:00.532Z",
     "performance": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "score": 3
+      "score": 4
     }
   },
   {
@@ -3507,6 +3507,24 @@
     "post_id": "29738218499107583",
     "product_name": "",
     "hook": "Xoay 360 độ, chỉnh được góc nghiêng!",
-    "publish_time": "2026-12-09T11:17:12.199Z"
+    "publish_time": "2026-12-09T11:17:12.199Z",
+    "performance": {
+      "reactions": 0,
+      "comments": 1,
+      "shares": 0,
+      "score": 3
+    }
+  },
+  {
+    "post_id": "1152330097503732",
+    "product_name": "",
+    "hook": "Ba cục sạc, ba sợi dây cho iPhone, Watch, AirPods? 😩",
+    "publish_time": "2026-12-09T13:27:04.663Z",
+    "performance": {
+      "reactions": 0,
+      "comments": 1,
+      "shares": 0,
+      "score": 3
+    }
   }
 ]
