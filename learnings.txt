@@ -1,8 +1,8 @@
-- **Ưu tiên chủ đề "gom gọn, giảm bừa bộn"**: hook tốt nhất là "Phụ kiện lặt vặt, gom vào đây cho gọn!" (Score 9). Tiếp theo là "Bốn thiết bị, sạc chung một cục!" và "Đầu giường bạn đang có mấy cục sạc?" (cùng Score 5). Nên khai thác các ý "nhiều món → một món", "gọn bàn", "gọn đầu giường".
-- **Nói lợi ích đời thường, không nói thông số**: các hook liệt kê tính năng như "xoay 360 độ", "gập làm ba", "xoay cả vòng", "Mac lẫn Windows", "phím gaming" đều chỉ đạt 3. Tránh mở đầu bằng tính năng kỹ thuật.
-- **Dùng con số cụ thể và hình ảnh quen thuộc**: "Bốn thiết bị", "mấy cục sạc", "đầu giường" giúp người xem tự liên hệ ngay. Câu hỏi nên chạm vào cảnh trong nhà của họ.
-- **Tình huống khó chịu cụ thể có hiệu quả nhẹ**: mưa ướt laptop, màn hình bị chói cạnh cửa sổ, hoặc yếu tố bất ngờ thị giác như "nhìn như đèn mà là sạc" đều đạt 4. Có thể dùng, nhưng phải gắn với cảnh dễ hình dung.
-- **Tránh hook lo âu khi đi công tác/du lịch**: quên cáp, ổ cắm chỉ có một, hộ chiếu để chung ngăn, xách thêm vali đều chỉ đạt 3. Nhóm này ít người tương tác.
-- **Emoji không giúp tăng tương tác**: phần lớn hook có emoji vẫn chỉ đạt 3. Chỉ dùng tối đa một emoji, không coi đó là điểm nhấn.
-- **Hook ngắn, khẳng định, mang tính rủ rê**: câu dưới 10 từ, kết bằng lời kêu gọi nhẹ ("cho gọn!", "chung một cục!") hiệu quả hơn câu hỏi dài.
-- **Lưu ý về độ tin cậy của dữ liệu**: mẫu rất nhỏ, chưa có lượt share nào, và hầu hết video chỉ có 1 comment (có thể là comment của chính page). Coi các kết luận trên là giả thuyết cần thử thêm. Nên chủ động thêm CTA mời bình luận/chia sẻ, ví dụ "Tag đứa bạn bàn bừa nhất".
+- Ưu tiên hook về **gom gọn, giảm bừa bộn** (“gom vào đây cho gọn”, “sạc chung một cục”). Đây là nhóm điểm cao nhất (9 và 5).
+- Chọn bối cảnh **đời thường, ai cũng gặp** như đầu giường, bàn làm việc hay balo đi mưa. Tránh tình huống ngách như công tác, hộ chiếu, vali, gaming, vì các hook này đều chỉ đạt 3 điểm.
+- Viết câu **ngắn, khẳng định lợi ích** hoặc hỏi một câu khiến người xem tự soi lại mình (“Đầu giường bạn đang có mấy cục sạc?”). Không mở đầu bằng thông số kỹ thuật như xoay 360°, gập làm ba hay tương thích Mac/Windows.
+- Ưu tiên sản phẩm **sạc đa thiết bị, hộp/túi đựng phụ kiện, chống nước hoặc chống chói cho laptop**. Bàn phím, giá đỡ, pin kèm dây và bút cảm ứng đang cho tương tác kém.
+- Tránh hook than phiền tiêu cực kiểu “quên dây sạc thì vô dụng 😩”. Nói thẳng vào cảm giác gọn gàng, tiện lợi sẽ hiệu quả hơn.
+- Emoji không giúp tăng tương tác (hook cao nhất không dùng emoji). Dùng tối đa một emoji, hoặc bỏ hẳn.
+- Lượt chia sẻ đang bằng 0. Kết reel bằng lời kêu gọi chia sẻ hoặc tag cụ thể, ví dụ “Tag đứa bạn có cả mớ dây sạc trên bàn”.
+- Dữ liệu còn rất ít (hầu hết chỉ có 1 bình luận). Coi đây là xu hướng tạm thời: mỗi đợt nên thử song song 2 kiểu hook cho cùng một sản phẩm để so sánh.
