@@ -3557,6 +3557,18 @@
     "hook": "Mưa lất phất, laptop trong balo có ổn không? 🌧️",
     "publish_time": "2026-12-12T04:45:59.853Z",
     "performance": {
+      "reactions": 1,
+      "comments": 1,
+      "shares": 0,
+      "score": 4
+    }
+  },
+  {
+    "post_id": "1040626798338692",
+    "product_name": "",
+    "hook": "Đi du lịch, cáp và phụ kiện nên có chỗ riêng!",
+    "publish_time": "2026-12-12T11:17:04.497Z",
+    "performance": {
       "reactions": 0,
       "comments": 1,
       "shares": 0,
@@ -3564,9 +3576,15 @@
     }
   },
   {
-    "post_id": "1040626798338692",
+    "post_id": "2433125940833906",
     "product_name": "",
-    "hook": "Đi du lịch, cáp và phụ kiện nên có chỗ riêng!",
-    "publish_time": "2026-12-12T11:17:04.497Z"
+    "hook": "Đầu giường bạn đang có mấy sợi cáp sạc? 🔌",
+    "publish_time": "2026-12-12T20:02:49.797Z",
+    "performance": {
+      "reactions": 0,
+      "comments": 1,
+      "shares": 0,
+      "score": 3
+    }
   }
 ]

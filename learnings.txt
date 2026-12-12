@@ -1,8 +1,8 @@
-- Ưu tiên hook về **gom gọn, giảm bừa bộn** (“gom vào đây cho gọn”, “sạc chung một cục”). Đây là nhóm điểm cao nhất (9 và 5).
-- Chọn bối cảnh **đời thường, ai cũng gặp** như đầu giường, bàn làm việc hay balo đi mưa. Tránh tình huống ngách như công tác, hộ chiếu, vali, gaming, vì các hook này đều chỉ đạt 3 điểm.
-- Viết câu **ngắn, khẳng định lợi ích** hoặc hỏi một câu khiến người xem tự soi lại mình (“Đầu giường bạn đang có mấy cục sạc?”). Không mở đầu bằng thông số kỹ thuật như xoay 360°, gập làm ba hay tương thích Mac/Windows.
-- Ưu tiên sản phẩm **sạc đa thiết bị, hộp/túi đựng phụ kiện, chống nước hoặc chống chói cho laptop**. Bàn phím, giá đỡ, pin kèm dây và bút cảm ứng đang cho tương tác kém.
-- Tránh hook than phiền tiêu cực kiểu “quên dây sạc thì vô dụng 😩”. Nói thẳng vào cảm giác gọn gàng, tiện lợi sẽ hiệu quả hơn.
-- Emoji không giúp tăng tương tác (hook cao nhất không dùng emoji). Dùng tối đa một emoji, hoặc bỏ hẳn.
-- Lượt chia sẻ đang bằng 0. Kết reel bằng lời kêu gọi chia sẻ hoặc tag cụ thể, ví dụ “Tag đứa bạn có cả mớ dây sạc trên bàn”.
-- Dữ liệu còn rất ít (hầu hết chỉ có 1 bình luận). Coi đây là xu hướng tạm thời: mỗi đợt nên thử song song 2 kiểu hook cho cùng một sản phẩm để so sánh.
+- Dữ liệu còn rất mỏng (hầu hết chỉ 0–1 reaction, 0 share), nên các xu hướng dưới đây chỉ là tín hiệu yếu, cần tiếp tục A/B test.
+- Ưu tiên hook về sự gọn gàng, ngăn nắp và giải quyết cảnh bừa bộn đời thường. Ví dụ hook tốt nhất: "Phụ kiện lặt vặt, gom vào đây cho gọn!" (Score 9). Hook này ngắn, tích cực và có cảm giác "chốt giải pháp" ngay.
+- Dùng câu hỏi chạm vào khung cảnh quen thuộc để người xem tự soi lại mình, ví dụ "Đầu giường bạn đang có mấy cục sạc? 🔌". Nên dùng danh từ cụ thể, dễ hình dung như "cục sạc", "balo", "cửa sổ".
+- Tình huống bất tiện có thật (mưa ướt laptop, màn hình chói nắng) cho kết quả khá. Hãy mô tả cảnh trước, rồi mới nhắc tới sản phẩm.
+- Tránh hook chỉ liệt kê tính năng hoặc thông số như "gập làm ba", "xoay 360 độ", "Mac lẫn Windows", "có dây có chân đế". Những hook này đều đạt điểm thấp nhất vì không gắn với nhu cầu của người xem.
+- Tránh hook phán xét hoặc dọa người xem ("phím của bạn đang chậm hơn bạn nghĩ") và hook kể khổ chung chung, xa người xem (công tác, hộ chiếu, vali).
+- Mỗi hook chỉ một ý, tối đa khoảng 10 từ, kèm 1 emoji khớp ngữ cảnh. Nên thêm lời kêu gọi dễ phản hồi, như "comment số cục sạc của bạn" hoặc "tag đứa bạn bừa bộn", để kéo bình luận và share, vì share hiện vẫn bằng 0.
+- Nhóm sản phẩm nên ưu tiên test: túi hoặc hộp đựng phụ kiện, sạc đa năng thay nhiều củ sạc, phụ kiện bảo vệ laptop. Hạn chế đẩy bàn phím và giá đỡ bằng hook kỹ thuật.
