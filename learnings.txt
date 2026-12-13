@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng (hầu hết chỉ 0–1 reaction, 0 share), nên các xu hướng dưới đây chỉ là tín hiệu yếu, cần tiếp tục A/B test.
-- Ưu tiên hook về sự gọn gàng, ngăn nắp và giải quyết cảnh bừa bộn đời thường. Ví dụ hook tốt nhất: "Phụ kiện lặt vặt, gom vào đây cho gọn!" (Score 9). Hook này ngắn, tích cực và có cảm giác "chốt giải pháp" ngay.
-- Dùng câu hỏi chạm vào khung cảnh quen thuộc để người xem tự soi lại mình, ví dụ "Đầu giường bạn đang có mấy cục sạc? 🔌". Nên dùng danh từ cụ thể, dễ hình dung như "cục sạc", "balo", "cửa sổ".
-- Tình huống bất tiện có thật (mưa ướt laptop, màn hình chói nắng) cho kết quả khá. Hãy mô tả cảnh trước, rồi mới nhắc tới sản phẩm.
-- Tránh hook chỉ liệt kê tính năng hoặc thông số như "gập làm ba", "xoay 360 độ", "Mac lẫn Windows", "có dây có chân đế". Những hook này đều đạt điểm thấp nhất vì không gắn với nhu cầu của người xem.
-- Tránh hook phán xét hoặc dọa người xem ("phím của bạn đang chậm hơn bạn nghĩ") và hook kể khổ chung chung, xa người xem (công tác, hộ chiếu, vali).
-- Mỗi hook chỉ một ý, tối đa khoảng 10 từ, kèm 1 emoji khớp ngữ cảnh. Nên thêm lời kêu gọi dễ phản hồi, như "comment số cục sạc của bạn" hoặc "tag đứa bạn bừa bộn", để kéo bình luận và share, vì share hiện vẫn bằng 0.
-- Nhóm sản phẩm nên ưu tiên test: túi hoặc hộp đựng phụ kiện, sạc đa năng thay nhiều củ sạc, phụ kiện bảo vệ laptop. Hạn chế đẩy bàn phím và giá đỡ bằng hook kỹ thuật.
+- Dữ liệu còn rất mỏng (Score chỉ 3–5, chênh lệch nhỏ, Comments luôn = 1, Shares = 0). Coi các kết luận dưới đây là xu hướng tạm thời, cần thử thêm để kiểm chứng.
+- Ưu tiên hook dạng câu hỏi về tình huống đau đầu quen thuộc, gắn bối cảnh cụ thể (trời mưa, đầu giường, ngồi cạnh cửa sổ). Ví dụ: "Đang đi thì mưa, laptop trong balo có ướt không? 🌧️", "Đầu giường bạn đang có mấy cục sạc? 🔌". Nhóm này đạt Score 4–5, cao nhất.
+- Hook gây tò mò kiểu "nhìn như A mà lại là B" cũng khá hiệu quả ("Nhìn như chiếc đèn, mà lại là bộ sạc!"). Nên dùng cho sản phẩm có ngoại hình bất ngờ.
+- Tránh mở đầu bằng liệt kê tính năng khô khan như "Xoay 360 độ…", "gập được làm ba", "3 trong 1…". Nhóm này luôn dừng ở mức Score 3.
+- Nhóm sản phẩm có tín hiệu tốt hơn: túi chống nước cho laptop, sạc gom nhiều thiết bị đặt đầu giường, miếng chống chói màn MacBook, sạc có thiết kế lạ. Nhóm bàn phím, giá đỡ, túi du lịch, case iPad hiện kém hơn, nên viết lại theo hướng nêu nỗi đau trước.
+- Hook nên có 1 emoji minh họa cảm xúc hoặc bối cảnh (🌧️ 🔌 ☀️). Các hook điểm cao đều có emoji, nhưng emoji không tự cứu được hook nói về tính năng.
+- Chưa reel nào có lượt share, nên cần cài sẵn lý do để chia sẻ ở cuối reel, ví dụ: "Tag đứa bạn hay quên sạc", "Gửi cho người hay đi công tác".
+- Bình luận đang dậm chân ở mức 1, nên kết reel bằng một câu hỏi dễ trả lời để kéo bình luận, ví dụ: "Bạn đang dùng mấy cục sạc? Comment số nhé".
