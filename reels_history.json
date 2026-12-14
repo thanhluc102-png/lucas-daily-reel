@@ -3593,10 +3593,10 @@
     "hook": "Vỏ bảo vệ, chân đế và bàn phím: một bộ 3 trong 1 cho iPad!",
     "publish_time": "2026-12-13T11:16:54.952Z",
     "performance": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "score": 3
+      "score": 4
     }
   },
   {
@@ -3605,6 +3605,18 @@
     "hook": "iPad của bạn đang chỉ để xem phim thôi à? 🤔",
     "publish_time": "2026-12-13T14:55:11.605Z",
     "performance": {
+      "reactions": 1,
+      "comments": 1,
+      "shares": 0,
+      "score": 4
+    }
+  },
+  {
+    "post_id": "1210041771972546",
+    "product_name": "",
+    "hook": "Đang sạc bao nhiêu W, nhìn màn hình là biết!",
+    "publish_time": "2026-12-14T11:17:15.152Z",
+    "performance": {
       "reactions": 0,
       "comments": 1,
       "shares": 0,
@@ -3612,9 +3624,15 @@
     }
   },
   {
-    "post_id": "1210041771972546",
+    "post_id": "1158259693489741",
     "product_name": "",
-    "hook": "Đang sạc bao nhiêu W, nhìn màn hình là biết!",
-    "publish_time": "2026-12-14T11:17:15.152Z"
+    "hook": "Đi công tác mà vẫn phải xách 2 túi? 🎒",
+    "publish_time": "2026-12-14T16:12:36.910Z",
+    "performance": {
+      "reactions": 0,
+      "comments": 1,
+      "shares": 0,
+      "score": 3
+    }
   }
 ]
