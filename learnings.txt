@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng: mọi video đều có 1 comment (có thể là comment ghim link), chênh lệch chỉ 0–2 reaction, chưa có share nào. Coi đây là xu hướng sơ bộ, cần thử thêm.
-- Ưu tiên hook dạng câu hỏi chạm vào cảnh đời thường quen thuộc như đầu giường, ngồi cạnh cửa sổ, trời mưa. Ví dụ: "Đầu giường bạn đang có mấy cục sạc? 🔌" đạt điểm cao nhất (5).
-- Nêu một nỗi khó chịu cụ thể, dễ hình dung trước khi nhắc đến sản phẩm. Ví dụ: màn MacBook bị chói nắng, laptop dính mưa trong balo.
-- Hook gây bất ngờ kiểu "Nhìn như X, mà lại là Y" có hiệu quả, nên dùng cho sản phẩm có thiết kế lạ.
-- Hook khơi gợi tiềm năng chưa dùng hết của thiết bị có tác dụng. Ví dụ: "iPad của bạn đang chỉ để xem phim thôi à?" Nhóm phụ kiện iPad và MacBook nhìn chung tương tác khá hơn.
-- Tránh hook liệt kê tính năng hoặc thông số khô khan như "Xoay 360 độ…", "Đang sạc bao nhiêu W…", "Một giá đỡ cho taplo…". Các hook này đều chỉ đạt điểm thấp nhất.
-- Tránh lặp lại góc "đi công tác/du lịch phải xách nhiều túi" và "quên dây sạc", vì đã thử nhiều lần mà không có reaction.
-- Chưa có share nào, nên cần thêm lý do để chia sẻ: lời kêu gọi "tag đứa bạn hay…", mẹo hữu ích, hoặc câu hỏi mở để người xem trả lời trong phần comment.
+- **Dữ liệu còn rất mỏng:** điểm chỉ dao động 3–5, Shares luôn bằng 0 và mỗi bài đều đúng 1 comment (nhiều khả năng là comment ghim link). Các quy tắc dưới đây chỉ là xu hướng ban đầu, cần A/B test thêm.
+- **Ưu tiên hook dạng câu hỏi gắn với một tình huống đời thường cụ thể.** Bài tốt nhất là "Đầu giường bạn đang có mấy cục sạc? 🔌" (5 điểm). Các bài 4 điểm cũng cùng kiểu: "Màn MacBook bóng loáng, ngồi cạnh cửa sổ…", "Mưa lất phất, laptop trong balo…".
+- **Mô tả bối cảnh có hình ảnh** (cửa sổ nắng, trời mưa, đầu giường) tốt hơn nói chung chung. Thêm 1 emoji cảm xúc ở cuối hook.
+- **Hook bất ngờ hoặc lạ mắt có hiệu quả.** "Nhìn như chiếc đèn, mà lại là bộ sạc!" và "3 trong 1 cho iPad" đạt 4 điểm. Hãy nhấn vào điểm "một món làm được nhiều việc".
+- **Tránh hook chỉ liệt kê tính năng kỹ thuật,** ví dụ "Xoay 360 độ…", "Đang sạc bao nhiêu W…", "Đeo chéo, đeo vai…". Nhóm này đều chỉ đạt 3 điểm.
+- **Tránh hook mở đầu bằng nỗi lo chung chung** về du lịch, công tác hay cáp rối ("xách 2 túi", "cáp rối nữa rồi"). Nhóm này đã lặp nhiều và luôn ở mức 3 điểm. Nếu dùng, phải đổi sang góc nhìn mới cụ thể hơn.
+- **Nhóm sản phẩm nhỉnh hơn:** sạc đầu giường hoặc sạc nhiều thiết bị, phụ kiện iPad/MacBook. Phím gaming, túi du lịch và giá đỡ đang kém.
+- **Mục tiêu chính là kéo Share,** vì đây là chỉ số nặng điểm nhất mà hiện vẫn bằng 0. Hãy chèn câu khơi gợi tag hoặc chia sẻ (ví dụ "Tag người hay để sạc bừa bộn 😆") hoặc đặt câu hỏi mở để người xem trả lời thật trong comment.
