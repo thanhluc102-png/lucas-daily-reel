@@ -1,8 +1,8 @@
-- **Dữ liệu còn rất mỏng:** điểm chỉ dao động 3–5, Shares luôn bằng 0 và mỗi bài đều đúng 1 comment (nhiều khả năng là comment ghim link). Các quy tắc dưới đây chỉ là xu hướng ban đầu, cần A/B test thêm.
-- **Ưu tiên hook dạng câu hỏi gắn với một tình huống đời thường cụ thể.** Bài tốt nhất là "Đầu giường bạn đang có mấy cục sạc? 🔌" (5 điểm). Các bài 4 điểm cũng cùng kiểu: "Màn MacBook bóng loáng, ngồi cạnh cửa sổ…", "Mưa lất phất, laptop trong balo…".
-- **Mô tả bối cảnh có hình ảnh** (cửa sổ nắng, trời mưa, đầu giường) tốt hơn nói chung chung. Thêm 1 emoji cảm xúc ở cuối hook.
-- **Hook bất ngờ hoặc lạ mắt có hiệu quả.** "Nhìn như chiếc đèn, mà lại là bộ sạc!" và "3 trong 1 cho iPad" đạt 4 điểm. Hãy nhấn vào điểm "một món làm được nhiều việc".
-- **Tránh hook chỉ liệt kê tính năng kỹ thuật,** ví dụ "Xoay 360 độ…", "Đang sạc bao nhiêu W…", "Đeo chéo, đeo vai…". Nhóm này đều chỉ đạt 3 điểm.
-- **Tránh hook mở đầu bằng nỗi lo chung chung** về du lịch, công tác hay cáp rối ("xách 2 túi", "cáp rối nữa rồi"). Nhóm này đã lặp nhiều và luôn ở mức 3 điểm. Nếu dùng, phải đổi sang góc nhìn mới cụ thể hơn.
-- **Nhóm sản phẩm nhỉnh hơn:** sạc đầu giường hoặc sạc nhiều thiết bị, phụ kiện iPad/MacBook. Phím gaming, túi du lịch và giá đỡ đang kém.
-- **Mục tiêu chính là kéo Share,** vì đây là chỉ số nặng điểm nhất mà hiện vẫn bằng 0. Hãy chèn câu khơi gợi tag hoặc chia sẻ (ví dụ "Tag người hay để sạc bừa bộn 😆") hoặc đặt câu hỏi mở để người xem trả lời thật trong comment.
+- **Dữ liệu chưa đủ để kết luận:** mọi reel đều có đúng 1 comment (có thể là comment của chính page), 0 share, chênh lệch chỉ 0–1 reaction. Các xu hướng dưới đây chỉ là giả thuyết để thử nghiệm, chưa phải quy luật.
+- **Ưu tiên hook là câu hỏi gắn với bối cảnh cụ thể, dễ hình dung** (ngồi cạnh cửa sổ, mưa lất phất, balo rối cáp). Nhóm này chiếm phần lớn các reel đạt điểm 4.
+- **Ưu tiên nhóm sản phẩm MacBook/iPad/laptop** (chống chói, chống nước, ốp 3 trong 1, iPad làm việc), vì đây là nhóm duy nhất có reaction lặp lại.
+- **Hook kiểu "bất ngờ hình dạng" có tiềm năng** (ví dụ "Nhìn như chiếc đèn, mà lại là bộ sạc!"), nên thử thêm các so sánh "trông như X nhưng là Y".
+- **Hạn chế hook chỉ liệt kê tính năng khô khan** ("Xoay 360 độ…", "Ấn một cái, vặn một cái…", "Đeo chéo, đeo vai…"). Nhóm này đều 0 reaction.
+- **Tránh lặp chủ đề "đi công tác/xách thêm túi"**: đã dùng 3 lần, lần nào cũng 0 reaction.
+- **Cuối mỗi reel thêm CTA kích thích comment/share** ("Tag đứa bạn hay quên dây sạc", "Bạn thuộc team nào? Comment 1 hoặc 2"), vì share đang bằng 0 trên toàn bộ dữ liệu.
+- **Giữ hook ngắn (dưới 12 chữ) với 1 emoji cảm xúc ở cuối.** Đồng thời thử A/B nhiều biến thể cho cùng một sản phẩm để có dữ liệu đáng tin hơn.
