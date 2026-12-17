@@ -1,8 +1,8 @@
-- **Dữ liệu chưa đủ để kết luận:** mọi reel đều có đúng 1 comment (có thể là comment của chính page), 0 share, chênh lệch chỉ 0–1 reaction. Các xu hướng dưới đây chỉ là giả thuyết để thử nghiệm, chưa phải quy luật.
-- **Ưu tiên hook là câu hỏi gắn với bối cảnh cụ thể, dễ hình dung** (ngồi cạnh cửa sổ, mưa lất phất, balo rối cáp). Nhóm này chiếm phần lớn các reel đạt điểm 4.
-- **Ưu tiên nhóm sản phẩm MacBook/iPad/laptop** (chống chói, chống nước, ốp 3 trong 1, iPad làm việc), vì đây là nhóm duy nhất có reaction lặp lại.
-- **Hook kiểu "bất ngờ hình dạng" có tiềm năng** (ví dụ "Nhìn như chiếc đèn, mà lại là bộ sạc!"), nên thử thêm các so sánh "trông như X nhưng là Y".
-- **Hạn chế hook chỉ liệt kê tính năng khô khan** ("Xoay 360 độ…", "Ấn một cái, vặn một cái…", "Đeo chéo, đeo vai…"). Nhóm này đều 0 reaction.
-- **Tránh lặp chủ đề "đi công tác/xách thêm túi"**: đã dùng 3 lần, lần nào cũng 0 reaction.
-- **Cuối mỗi reel thêm CTA kích thích comment/share** ("Tag đứa bạn hay quên dây sạc", "Bạn thuộc team nào? Comment 1 hoặc 2"), vì share đang bằng 0 trên toàn bộ dữ liệu.
-- **Giữ hook ngắn (dưới 12 chữ) với 1 emoji cảm xúc ở cuối.** Đồng thời thử A/B nhiều biến thể cho cùng một sản phẩm để có dữ liệu đáng tin hơn.
+- **Lưu ý về dữ liệu:** Chênh lệch giữa các video chỉ là 1 reaction (Score 3 so với 4), Share đều bằng 0 và mỗi video đúng 1 comment (có thể là comment tự đăng). Các xu hướng dưới đây chỉ mang tính tham khảo, cần A/B test thêm.
+- **Ưu tiên hook là câu hỏi đặt người xem vào một tình huống cụ thể, dễ hình dung:** ngồi cạnh cửa sổ bị lóa màn hình, mưa ướt laptop trong balo, cáp rối trong balo. Nhóm này thường đạt Score 4.
+- **Dùng hook gây tò mò hoặc bất ngờ về hình dáng sản phẩm** (kiểu "Nhìn như chiếc đèn, mà lại là bộ sạc!"), hoặc nhấn vào giá trị "nhiều trong 1" (iPad 3 trong 1).
+- **Hook "thách thức" thói quen người dùng có hiệu quả**, ví dụ "iPad của bạn đang chỉ để xem phim thôi à?". Nên ưu tiên nhóm iPad/MacBook, vì nhóm này cho kết quả tốt hơn sạc dự phòng hay bàn phím gaming.
+- **Tránh hook chỉ liệt kê tính năng khô khan:** "Xoay 360 độ", "Ấn một cái, vặn một cái", "Đeo chéo, đeo vai…", "Đang sạc bao nhiêu W". Nhóm này đều chỉ đạt Score 3.
+- **Tránh lặp lại chủ đề "đi công tác / xách thêm túi"** (đã dùng 3 lần, đều Score 3). Mỗi reel nên chọn một bối cảnh mới.
+- **Chèn yếu tố kích thích chia sẻ, vì Share hiện bằng 0:** tag người hay quên sạc, mẹo nhỏ đáng lưu lại, hoặc so sánh trước/sau gây "wow".
+- **Kết reel bằng một câu hỏi mở dễ trả lời** (ví dụ "Bạn đang dùng mấy sợi cáp?") để kéo comment thật từ khách hàng.
