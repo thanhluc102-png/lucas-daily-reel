@@ -48,6 +48,6 @@ runs/                  log agent, để debug
 ## Thương hiệu
 
 - Tên: Lucas Combo, gọi tắt "Lucas". Website lucas.vn.
-- Màu: navy `#0B1B2E`, gold `#C9A227`.
+- Màu video (giao diện B, từ 18/12/2026): nền sáng `#F4F5F8`, chữ `#0B0F19`, nhấn xanh Lucas `#1D5BFF`. Chi tiết: `rules/visual.md`.
 - Từ 2017, hơn 500.000 khách, ~21 thương hiệu (Tomtoc, PITAKA, Anker, JCPAL, Innostyle, SATECHI, WiWU...).
 - Giọng thương hiệu: thẳng, hiểu chuyện, không nổ. Không dùng "cực kỳ", "siêu phẩm", "đỉnh cao".

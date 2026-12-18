@@ -4,7 +4,8 @@
  *
  *   node scripts/gen-scenes.mjs <product_id>   -> jobs/<job_id>.json  (in job_id ra stdout + GITHUB_OUTPUT)
  *
- * Claude chỉ viết phần SÁNG TẠO (text từng cảnh + vai + thời lượng + kiểu hook).
+ * Claude chỉ viết phần SÁNG TẠO (text từng cảnh + vai + thời lượng + tiêu đề trên hình)
+ * và XEM ảnh sản phẩm thật để chọn ảnh hợp từng câu.
  * Code lắp phần cơ học (idx, sku_ref, asset, overlay, products, audio, cta) để
  * chắc chắn khớp schema. Sinh xong tự chạy validate.mjs, lỗi thì nhờ Claude sửa
  * lại tối đa 2 lần. Cần ANTHROPIC_API_KEY.
@@ -53,7 +54,39 @@ const product = {
   price_is_from: priceIsFrom,
   url: p.permalink,
   image: images[0],
+  // Mô tả gốc: validate.mjs dùng để kiểm con số trong tiêu đề trên hình có thật không.
+  facts: desc,
 };
+
+// --- ảnh thu nhỏ cho Claude XEM rồi chọn ảnh hợp từng cảnh -------------------
+// Trước đây cảnh i lấy ảnh thứ i theo vòng, nên câu nói một đằng ảnh một nẻo.
+// Tải từng ảnh (cùng header với render.mjs), thu về JPEG 512px bằng ffmpeg.
+// Lỗi ảnh nào thì bỏ ảnh đó; không xem được ảnh nào thì quay về chọn theo vòng.
+const MAX_THUMBS = 12;
+async function thumbs() {
+  const out = [];
+  const tmp = path.join(root, 'build', 'thumbs');
+  fs.mkdirSync(tmp, { recursive: true });
+  for (let i = 0; i < Math.min(images.length, MAX_THUMBS); i++) {
+    try {
+      const r = await fetch(images[i], { headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+        'Referer': 'https://lucas.vn/', 'x-lucas-key': 'lucas-daily-reel-secret',
+      } });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const raw = path.join(tmp, `raw-${i}`);
+      const jpg = path.join(tmp, `anh-${i}.jpg`);
+      fs.writeFileSync(raw, Buffer.from(await r.arrayBuffer()));
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', raw, '-vf', 'scale=512:512:force_original_aspect_ratio=decrease', '-q:v', '4', jpg]);
+      out.push({ i, data: fs.readFileSync(jpg).toString('base64') });
+    } catch (e) {
+      console.warn(`[gen] bỏ ảnh ${i} (${e.message})`);
+    }
+  }
+  return out;
+}
+const THUMBS = await thumbs();
+console.log(`[gen] Claude xem ${THUMBS.length}/${images.length} ảnh sản phẩm`);
 
 const editorial = (() => {
   try { return fs.readFileSync(path.join(root, 'rules', 'editorial.md'), 'utf8'); } catch { return ''; }
@@ -75,7 +108,7 @@ fs.writeFileSync(path.join(root, 'build', 'data.json'), JSON.stringify({
 // --- schema cho phần sáng tạo Claude trả về ---------------------------------
 const SCHEMA = {
   type: 'object', additionalProperties: false,
-  required: ['title', 'format', 'scenes', 'price_scene_index', 'hook', 'caption'],
+  required: ['title', 'format', 'scenes', 'price_scene_index', 'caption'],
   properties: {
     title: { type: 'string' },
     format: { enum: ['hook', 'premium', 'unbox', 'threads'] },
@@ -84,26 +117,19 @@ const SCHEMA = {
       type: 'array',
       items: {
         type: 'object', additionalProperties: false,
-        required: ['role', 'text', 'duration_sec'],
+        required: ['role', 'text', 'duration_sec', 'headline', 'headline_em', 'image'],
         properties: {
           role: { enum: ['hook', 'body', 'proof', 'price', 'cta'] },
           text: { type: 'string' },
           duration_sec: { type: 'number' },
+          headline: { type: 'string' },
+          headline_em: { type: 'string' },
+          image: { type: 'integer' },
         },
       },
     },
     price_scene_index: { type: 'integer' },
     price_label: { type: 'string' },
-    hook: {
-      type: 'object', additionalProperties: false, required: ['style'],
-      properties: {
-        style: { enum: ['stack', 'flash', 'slam', 'highlight'] },
-        hero: { type: 'string' },
-        hl: { type: 'array', items: { type: 'string' } },
-        hlPhrase: { type: 'string' },
-        lines: { type: 'array', items: { type: 'string' } },
-      },
-    },
   },
 };
 
@@ -142,11 +168,22 @@ SỰ THẬT — TUYỆT ĐỐI KHÔNG BỊA:
 - Nếu không chắc con số, mô tả định tính ("nhiều cổng", "sạc nhanh") thay vì bịa số cụ thể.
 - Không "làm tròn cho oách" (vd ghi "6 cổng" khi chỉ có 3). Sai một con số là quảng cáo sai.
 
-KINETIC HOOK — chọn "style" hợp câu hook:
-- "slam": hook có CON SỐ/thông số mạnh -> đặt hero = con số đó (vd "170W"), pre = 1 dòng trước, post = 1 dòng sau.
-- "highlight": hook nêu nỗi lo -> lines = 2-3 dòng ngắn tách ra, hlPhrase = cụm cần tô (phải nằm nguyên trong 1 dòng).
-- "stack"/"flash": hook câu hỏi -> lines = 2-4 dòng ngắn tách ra, hl = 1-2 từ khoá cần tô gold.
-Nội dung hook trong "hook" phải KHỚP với text của cảnh hook (cùng câu, chỉ tách dòng/tô chữ).
+TIÊU ĐỀ TRÊN HÌNH (field "headline" từng cảnh) — chữ lớn ngay dưới ảnh, người xem tắt tiếng đọc cái này trước:
+- Cảnh hook: headline = câu hook, có thể rút gọn, tối đa 8 từ / 44 ký tự.
+- Cảnh body/proof/cta: 2–5 từ, tối đa 28 ký tự, nói đúng ý chính của câu cảnh đó (vd "MagSafe 15W", "Mở phẳng 180°", "Sạc cùng lúc 3 thiết bị", "Đặt tại lucas.vn").
+- Cảnh price: headline để trống "" (hình tự hiện khối giá lấy từ web).
+- Con số trong headline phải có sẵn trong text cảnh đó hoặc trong tên/mô tả sản phẩm. Không thêm số mới.
+- Không dùng "siêu", "nhất", "số 1", "hàng đầu", không viết HOA toàn bộ, không dấu chấm cuối.
+- headline_em: một cụm nằm NGUYÊN VĂN trong headline để tô xanh (thường là con số hoặc ý mạnh nhất). Không cần thì để "".
+
+CHỌN ẢNH (field "image" từng cảnh = số thứ tự ảnh):
+${THUMBS.length
+    ? `- Ảnh sản phẩm thật đính kèm phía trên, đánh số "Ảnh 0", "Ảnh 1"... Chọn ảnh THỂ HIỆN ĐÚNG điều câu cảnh đó nói (nói sạc Apple Watch thì chọn ảnh có Apple Watch, nói ngăn laptop thì chọn ảnh mở ngăn laptop).
+- Hai cảnh liền nhau KHÔNG dùng cùng một ảnh. Đủ ảnh thì mỗi ảnh chỉ dùng một lần.
+- Hook chọn ảnh rõ sản phẩm, bắt mắt. Cảnh price chọn ảnh chụp sản phẩm rõ nhất.
+- Hạn chế ảnh có nhiều chữ quảng cáo tiếng nước ngoài, ảnh mờ hoặc ảnh chỉ có hộp.
+- Chỉ dùng số của ảnh có trong danh sách: ${THUMBS.map((t) => t.i).join(', ')}.`
+    : `- Không xem được ảnh: cảnh thứ k dùng image = k.`}
 ${extraFix ? `\nSỬA LỖI validator lần trước:\n${extraFix}\n` : ''}
 Chỉ trả JSON đúng schema, không thêm gì khác.`;
 }
@@ -155,22 +192,45 @@ Chỉ trả JSON đúng schema, không thêm gì khác.`;
 // trợ maxItems), nên chặn kiểu "sinh loạn" ở đây — đã từng gặp hook.lines bị
 // nhồi hàng trăm phần tử " " làm tràn max_tokens và cắt đứt JSON.
 function sanitizeCreative(c) {
-  // Bỏ luôn phần tử chỉ có dấu câu (đã gặp "," lọt vào lines) — lên hình sẽ
-  // thành một dấu phẩy lơ lửng.
-  const clean = (arr, max) => arr
-    .map((s) => String(s ?? '').trim())
-    .filter((s) => /[\p{L}\p{N}]/u.test(s))
-    .slice(0, max);
-  if (Array.isArray(c?.hook?.lines)) {
-    const n = c.hook.lines.length;
-    c.hook.lines = clean(c.hook.lines, 4);
-    if (n > c.hook.lines.length) console.warn(`[gen] hook.lines có ${n} dòng -> lọc còn ${c.hook.lines.length}`);
-  }
-  if (Array.isArray(c?.hook?.hl)) c.hook.hl = clean(c.hook.hl, 3);
-  if (c?.hook?.style === 'highlight' && !c.hook.hlPhrase && c.hook.lines?.length) {
-    c.hook.hlPhrase = c.hook.lines[c.hook.lines.length - 1];
+  // Tiêu đề trên hình: bỏ khoảng trắng thừa và dấu chấm cuối; headline_em phải nằm
+  // nguyên văn trong headline, không thì bỏ tô màu (đỡ một lượt validator báo lỗi).
+  for (const s of c?.scenes || []) {
+    s.headline = String(s.headline ?? '').replace(/\s+/g, ' ').trim().replace(/[.。]+$/, '');
+    s.headline_em = String(s.headline_em ?? '').trim();
+    if (s.headline_em && !s.headline.includes(s.headline_em)) s.headline_em = '';
   }
   return c;
+}
+
+// Nội dung gửi Claude: ảnh thu nhỏ (có nhãn "Ảnh i") rồi tới lời dặn.
+function userContent(extraFix) {
+  const blocks = [];
+  for (const t of THUMBS) {
+    blocks.push({ type: 'text', text: `Ảnh ${t.i}:` });
+    blocks.push({ type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data: t.data } });
+  }
+  blocks.push({ type: 'text', text: buildPrompt(extraFix) });
+  return blocks;
+}
+
+// Ảnh cho từng cảnh theo lựa chọn của Claude. Số ngoài danh sách thì quay về
+// chọn theo vòng; hai cảnh liền nhau trùng ảnh thì đổi sang ảnh chưa dùng.
+function pickImages(scenes) {
+  const ok = new Set(THUMBS.map((t) => t.i));
+  const okList = [...ok];
+  const used = new Set();
+  return scenes.map((s, i, arr) => {
+    const valid = Number.isInteger(s.image) && (ok.size ? ok.has(s.image) : s.image >= 0 && s.image < images.length);
+    let k = valid ? s.image : (ok.size ? okList[i % okList.length] : i % images.length);
+    const prev = i ? arr[i - 1]._img : -1;
+    if (k === prev && images.length > 1) {
+      const pool = (ok.size ? [...ok] : images.map((_, j) => j)).filter((j) => j !== prev);
+      k = pool.find((j) => !used.has(j)) ?? pool[0];
+    }
+    s._img = k;
+    used.add(k);
+    return images[k];
+  });
 }
 
 async function askClaude(extraFix) {
@@ -181,7 +241,7 @@ async function askClaude(extraFix) {
     model: MODEL, max_tokens: 16000,
     output_config: { effort: 'low', format: { type: 'json_schema', schema: SCHEMA } },
     fallbacks: 'default',
-    messages: [{ role: 'user', content: buildPrompt(extraFix) }],
+    messages: [{ role: 'user', content: userContent(extraFix) }],
   };
   const r = await fetch(API, {
     method: 'POST',
@@ -202,13 +262,16 @@ async function askClaude(extraFix) {
 // --- lắp job hoàn chỉnh ------------------------------------------------------
 function assemble(creative) {
   const jobId = new Date().toISOString().slice(0, 10) + '_' + Math.random().toString(36).slice(2, 7);
+  const srcs = pickImages(creative.scenes);
   const scenes = creative.scenes.map((s, i) => {
     const scene = {
       idx: i, role: s.role, text: s.text.trim(),
       duration_sec: Math.round(s.duration_sec * 10) / 10,
       sku_ref: product.sku,
-      asset: { type: 'product_image', src: images[i % images.length], focus: 'center' },
+      asset: { type: 'product_image', src: srcs[i], focus: 'center' },
     };
+    if (s.headline) scene.headline = s.headline;
+    if (s.headline && s.headline_em) scene.headline_em = s.headline_em;
     if (i === creative.price_scene_index || s.role === 'price') {
       scene.overlay = { price_badge: true, label: (creative.price_label || (onSale ? `GIẢM ${discount}%` : 'CHÍNH HÃNG')).slice(0, 24) };
     }
@@ -217,10 +280,9 @@ function assemble(creative) {
   return {
     version: 1, job_id: jobId, title: (creative.title || product.name).slice(0, 60),
     format: creative.format || 'hook', aspect: '9:16',
-    brand: { bg: '#0B1B2E', accent: '#C9A227' },
+    brand: { bg: '#F4F5F8', accent: '#1D5BFF' },
     audio: { voice_provider: 'elevenlabs', gender: 'nu', region: 'mien_nam', speed: 1.05, bgm: 'auto', bpm: 195, ...(voiceId ? { voice_id: voiceId } : {}) },
     subtitle: { style: 'karaoke' },
-    hook: creative.hook,
     products: [product],
     scenes,
     cta: { text: 'Lucas.vn — chính hãng, bảo hành đầy đủ', url: product.url },
@@ -269,8 +331,7 @@ for (let attempt = 1; attempt <= 3; attempt++) {
     } else {
       // Lỗi khi gọi/parse Claude — vẫn phải nhắc lại yêu cầu, nếu không lần
       // thử sau sẽ chạy với fix rỗng và dễ lặp lại đúng lỗi cũ.
-      fix = `Phản hồi lần trước không dùng được (${e.message}). Trả về JSON hợp lệ, gọn, đúng schema. `
-          + `"hook.lines" tối đa 4 dòng, không có dòng rỗng hay dòng chỉ chứa khoảng trắng.`;
+      fix = `Phản hồi lần trước không dùng được (${e.message}). Trả về JSON hợp lệ, gọn, đúng schema.`;
       console.warn(`[gen] lỗi khi lấy nội dung từ Claude, thử lại: ${e.message}`);
     }
   }

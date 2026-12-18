@@ -16,8 +16,8 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "bg": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "default": "#0B1B2E" },
-        "accent": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "default": "#C9A227" }
+        "bg": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "default": "#F4F5F8" },
+        "accent": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "default": "#1D5BFF" }
       }
     },
 
@@ -63,7 +63,8 @@
             "description": "true khi là sản phẩm biến thể — giá là giá thấp nhất, lời thoại BẮT BUỘC kèm 'chỉ từ'"
           },
           "url": { "type": "string", "format": "uri" },
-          "image": { "type": "string" }
+          "image": { "type": "string" },
+          "facts": { "type": "string", "description": "Mô tả ngắn lấy từ web — validate.mjs dùng để đối chiếu mọi con số trong tiêu đề" }
         }
       }
     },
@@ -81,6 +82,14 @@
           "role": { "enum": ["hook", "body", "proof", "price", "cta"] },
           "text": { "type": "string", "minLength": 1 },
           "duration_sec": { "type": "number", "minimum": 1.5, "maximum": 8 },
+          "start_sec": { "type": "number", "description": "align.mjs ghi sau khi đo giọng thật" },
+          "end_sec": { "type": "number" },
+          "headline": {
+            "type": "string",
+            "maxLength": 44,
+            "description": "Tiêu đề lớn trên hình (rules/visual.md). Hook ≤44 ký tự, cảnh khác ≤28; cảnh price để trống"
+          },
+          "headline_em": { "type": "string", "description": "Cụm chữ trong headline tô xanh #1D5BFF — phải nằm nguyên văn trong headline" },
           "sku_ref": { "type": "string", "description": "SKU của sản phẩm được nhắc ở cảnh này" },
           "asset": {
             "type": "object",

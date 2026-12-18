@@ -29,6 +29,11 @@ const BANNED_WORDS = [
 
 const FROM_MARKERS = ['chỉ từ', 'chỉ  từ', 'giá từ', ' từ '];
 
+// Tiêu đề trên hình (scene.headline): chữ to nhất khung, nên chặn chặt hơn lời đọc.
+// Từ so sánh tuyệt đối vướng luật quảng cáo (đã quét khỏi web 11/12/2026).
+const HEADLINE_BANNED = /(^|[\s,.!?])(siêu|nhất|số 1|số một|hàng đầu)(?=$|[\s,.!?])/i;
+const HEADLINE_MAX = { hook: 44, other: 28 };
+
 // Thương hiệu thật — AI vẽ logo ra là hàng nhái, cấm nhắc trong prompt
 const BRAND_WORDS = [
   'apple', 'macbook', 'iphone', 'ipad', 'airpods', 'tomtoc', 'pitaka',
@@ -187,6 +192,34 @@ function validate(job, file) {
       if (t.includes(w)) r.err(at, `dùng từ bị cấm: "${w}"`);
 
     if (s.sku_ref && !bySku.has(s.sku_ref)) r.err(at, `sku_ref không có trong products: ${s.sku_ref}`);
+
+    // ---- TIÊU ĐỀ TRÊN HÌNH -------------------------------------------------
+    if (s.headline) {
+      const h = norm(s.headline);
+      const max = s.role === 'hook' ? HEADLINE_MAX.hook : HEADLINE_MAX.other;
+      if (s.headline.length > max) r.err(at, `headline ${s.headline.length} ký tự — quá ${max}, lên hình sẽ tràn dòng`);
+      if (s.role === 'price') r.err(at, 'cảnh price để headline trống — khối giá lấy từ dữ liệu web');
+      for (const w of BANNED_WORDS) if (h.includes(w)) r.err(at, `headline dùng từ bị cấm: "${w}"`);
+      const ban = s.headline.match(HEADLINE_BANNED);
+      if (ban) r.err(at, `headline dùng "${ban[2]}" — từ so sánh tuyệt đối, vướng luật quảng cáo`);
+      // Đếm chữ cái để không bắt nhầm mã kỹ thuật như "USB-C 100W".
+      const letters = s.headline.match(/\p{L}/gu) || [];
+      if (letters.length >= 10 && !letters.some((c) => /\p{Ll}/u.test(c)))
+        r.err(at, 'headline viết HOA toàn bộ — khó đọc, viết thường như câu');
+      if (s.headline_em && !s.headline.includes(s.headline_em))
+        r.err(at, `headline_em "${s.headline_em}" không nằm nguyên văn trong headline`);
+      // Con số trên tiêu đề phải có sẵn trong lời đọc cảnh đó hoặc tên/mô tả sản phẩm.
+      const p = s.sku_ref ? bySku.get(s.sku_ref) : job.products[0];
+      const nguon = norm(`${s.text} ${p?.name || ''} ${p?.facts || ''}`).replace(/\s+/g, '');
+      for (const m of s.headline.matchAll(/\d+(?:[.,]\d+)*/g)) {
+        if (!nguon.includes(m[0])) r.err(at, `headline có số "${m[0]}" không thấy trong lời đọc hay mô tả sản phẩm — có thể là số bịa`);
+      }
+      if (extractPrices(s.headline).length) r.err(at, 'headline không ghi giá — giá chỉ hiện ở khối giá');
+      for (const pct of extractPercents(s.headline))
+        if (p && p.discount_pct !== undefined && pct !== p.discount_pct) r.err(at, `headline nói giảm ${pct}% nhưng ${p.sku} giảm ${p.discount_pct}%`);
+    }
+    if (i > 0 && s.asset?.src && s.asset.src === job.scenes[i - 1].asset?.src)
+      r.warn(at, 'dùng lại đúng ảnh của cảnh trước — người xem tưởng video đứng hình');
 
     // ---- BẪY GIÁ: kiểm tra kỹ nhất ---------------------------------------
     const prices = extractPrices(s.text);

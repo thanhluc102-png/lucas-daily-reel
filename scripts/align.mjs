@@ -192,17 +192,32 @@ job.scenes.forEach((s, si) => {
   const groups = [];
   let cur = [];
   let curLen = 0;
+  let used = 0; // số ký tự đã xếp vào cue
 
   for (const w of own) {
     const add = w.raw.length + (cur.length ? 1 : 0);
     const remainingCues = nCues - groups.length;
-    if (cur.length && curLen + add > target && remainingCues > 1) {
+    // Chữ kết thúc cụm (có dấu phẩy/chấm) mà chỉ vượt target một chút thì cho vào
+    // cue hiện tại rồi mới cắt, để ngắt đúng chỗ ngắt hơi của câu.
+    const ketCum = /[,.;:!?…]$/.test(w.raw) && curLen + add <= Math.min(perCue, target * 1.3);
+    if (cur.length && curLen + add > target && remainingCues > 1 && !ketCum) {
       groups.push(cur);
       cur = [];
       curLen = 0;
     }
     cur.push(w);
     curLen += add;
+    used += w.raw.length + 1;
+    // Ngắt theo cụm nghĩa: gặp dấu phẩy/chấm khi cue đã đủ ~nửa độ dài thì cắt
+    // luôn ở đây, thay vì để "Một cục pin sạc cả" | "iPhone, Apple Watch…".
+    // Chỉ cắt sớm khi phần còn lại vẫn vừa số cue còn lại (không tràn 2 dòng).
+    const conLai = nCues - groups.length - 1;
+    if (/[,.;:!?…]$/.test(w.raw) && curLen >= target * 0.5 && conLai > 0
+        && totalChars - used <= perCue * conLai) {
+      groups.push(cur);
+      cur = [];
+      curLen = 0;
+    }
   }
   if (cur.length) groups.push(cur);
 
