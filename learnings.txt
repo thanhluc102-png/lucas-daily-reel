@@ -1,8 +1,8 @@
-- **Lưu ý về dữ liệu:** Chênh lệch giữa các video chỉ là 1 reaction (Score 3 so với 4), Share đều bằng 0 và mỗi video đúng 1 comment (có thể là comment tự đăng). Các xu hướng dưới đây chỉ mang tính tham khảo, cần A/B test thêm.
-- **Ưu tiên hook là câu hỏi đặt người xem vào một tình huống cụ thể, dễ hình dung:** ngồi cạnh cửa sổ bị lóa màn hình, mưa ướt laptop trong balo, cáp rối trong balo. Nhóm này thường đạt Score 4.
-- **Dùng hook gây tò mò hoặc bất ngờ về hình dáng sản phẩm** (kiểu "Nhìn như chiếc đèn, mà lại là bộ sạc!"), hoặc nhấn vào giá trị "nhiều trong 1" (iPad 3 trong 1).
-- **Hook "thách thức" thói quen người dùng có hiệu quả**, ví dụ "iPad của bạn đang chỉ để xem phim thôi à?". Nên ưu tiên nhóm iPad/MacBook, vì nhóm này cho kết quả tốt hơn sạc dự phòng hay bàn phím gaming.
-- **Tránh hook chỉ liệt kê tính năng khô khan:** "Xoay 360 độ", "Ấn một cái, vặn một cái", "Đeo chéo, đeo vai…", "Đang sạc bao nhiêu W". Nhóm này đều chỉ đạt Score 3.
-- **Tránh lặp lại chủ đề "đi công tác / xách thêm túi"** (đã dùng 3 lần, đều Score 3). Mỗi reel nên chọn một bối cảnh mới.
-- **Chèn yếu tố kích thích chia sẻ, vì Share hiện bằng 0:** tag người hay quên sạc, mẹo nhỏ đáng lưu lại, hoặc so sánh trước/sau gây "wow".
-- **Kết reel bằng một câu hỏi mở dễ trả lời** (ví dụ "Bạn đang dùng mấy sợi cáp?") để kéo comment thật từ khách hàng.
+- Dữ liệu gần như đồng đều (Score 3–4, Shares = 0 toàn bộ, Comments luôn = 1) nên chênh lệch chưa có ý nghĩa thống kê. Chỉ coi đây là xu hướng sơ bộ và tiếp tục A/B test.
+- Ưu tiên hook là câu hỏi chạm đúng tình huống đời thường cụ thể, ví dụ "Mưa lất phất, laptop trong balo có ổn không?" hoặc "Cáp sạc trong balo lại rối nữa rồi?". Kiểu này có điểm nhỉnh hơn.
+- Dùng hook khiêu khích nhẹ, gợi ý người xem đang dùng đồ chưa hết công năng, ví dụ "iPad của bạn đang chỉ để xem phim thôi à?".
+- Với sản phẩm combo/đa năng (đặc biệt phụ kiện iPad), nêu rõ "3 trong 1" và liệt kê công năng ngay trong hook.
+- Hook đối lập bất ngờ ("Nhìn như X, mà lại là Y") chỉ dùng khi chữ Y thật sự gây ngạc nhiên và hữu ích (như đèn → bộ sạc), tránh kiểu chỉ khoe chất liệu.
+- Tránh hook mô tả tính năng khô khan, không có nỗi đau hay bối cảnh, như "Xoay 360 độ…", "Ấn một cái, vặn một cái…", "Đeo chéo, đeo vai…".
+- Tránh lặp chủ đề "đi công tác/xách thêm túi/mang 3 sợi sạc" vì đã dùng nhiều mà không nổi bật. Cần đổi góc nhìn hoặc bối cảnh mới.
+- Bắt buộc thêm CTA kích comment/share ở cuối, ví dụ "Tag đứa bạn hay quên sạc", "Bạn đang mang mấy sợi cáp? Comment số!", "Lưu lại trước chuyến đi tới". Mục tiêu là phá mức Shares = 0.
