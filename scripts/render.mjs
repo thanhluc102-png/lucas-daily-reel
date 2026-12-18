@@ -290,7 +290,7 @@ window.__render = (t) => {
     const fin = i === 0 ? 1 : easeOut((t - (s.start - FADE)) / (FADE + 0.2));
     const live = t >= s.start - FADE && t < next + 0.25;
     cards[i].style.opacity = live ? fin.toFixed(3) : '0';
-    const settle = i === 0 ? 1 - easeOut(t / 0.5) : 1 - fin;
+    const settle = i === 0 ? 0 : 1 - fin; // cảnh đầu đứng yên: khung 0 là ảnh bìa
     cards[i].style.transform = 'translateY(' + (settle * 14).toFixed(1) + 'px) scale(' + (1 + settle * 0.04).toFixed(4) + ')';
     const fout = 1 - smooth((t - (next - FADE * 0.4)) / FADE);
     const vis = live ? Math.min(fin, fout) : 0;
