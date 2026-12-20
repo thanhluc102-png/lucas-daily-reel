@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng (Score chỉ 3–4, chênh lệch đúng 1 reaction, 0 share toàn bộ), nên coi các quy tắc dưới đây là xu hướng cần tiếp tục A/B test, không phải kết luận chắc chắn.
-- Ưu tiên hook dạng câu hỏi nỗi đau, xưng "bạn", kèm 1 emoji. 4/10 hook câu hỏi đạt Score 4, so với chỉ 1/10 hook khẳng định. Ví dụ: "Cáp sạc trong balo của bạn lại rối nữa rồi? 😩".
-- Chọn tình huống đời thường, dễ hình dung ngay: mưa làm ướt laptop, cáp rối trong balo, ra ngoài phải mang nhiều sợi sạc, iPad chỉ để xem phim. Hạn chế ngữ cảnh hẹp như gaming hay viết vẽ trên iPad.
-- Nhóm sản phẩm nhích nhất là phụ kiện iPad (combo 3 trong 1, biến iPad thành máy làm việc), đồ bảo vệ hoặc chứa laptop khi đi lại, và giải pháp gom nhiều dây sạc thành một.
-- Tránh mở đầu bằng thông số hay tính năng khô: "Xoay 360 độ", "Đang sạc bao nhiêu W", "Ấn một cái, vặn một cái", "Nhìn như vải mà là kim loại". Cả nhóm này đều chỉ đạt Score 3. Nếu bắt buộc nêu tính năng, gói thành lợi ích "X trong 1" như hook combo iPad.
-- Cấu trúc gợi ý: câu hỏi nỗi đau, rồi "chỉ cần 1 món", rồi 2–3 lợi ích cụ thể.
-- Share đang bằng 0, cần chủ động kích share bằng CTA cụ thể, ví dụ "Tag đứa bạn hay quên sạc", "Gửi cho người hay đi công tác".
-- Kích comment thật thay cho comment mặc định, bằng câu hỏi lựa chọn ở cuối, ví dụ "Bạn đang dùng mấy sợi cáp? Comment số nhé!".
+- **Dữ liệu chưa đủ để kết luận:** mọi video chỉ chênh nhau 0–1 reaction, không có share, và comment luôn là 1 (có thể là comment ghim của page). Các gợi ý dưới đây chỉ là xu hướng yếu, cần test thêm.
+- **Ưu tiên hook là câu hỏi chạm nỗi đau hằng ngày, cụ thể, có emoji cảm xúc.** Ví dụ: "Cáp sạc trong balo lại rối nữa rồi? 😩", "Ra ngoài mà phải mang 3 sợi sạc? 😩", "Mưa lất phất, laptop trong balo có ổn không? 🌧️".
+- **Nhóm iPad (ốp/bàn phím 3 trong 1, đế xoay) và phụ kiện gom cáp nhỉnh hơn.** Nên làm thêm nội dung cho nhóm này, nhấn vào công dụng mở rộng, ví dụ "iPad không chỉ để xem phim".
+- **Hạn chế hook nặng thông số hoặc chất liệu** (số W, độ trễ phím gaming, "nhìn như vải mà là kim loại", "khối vuông mở ra ba đế sạc"). Chúng đều chỉ đạt điểm sàn.
+- **Hook mô tả thao tác hay kiểu đeo** ("ấn một cái vặn một cái", "đeo chéo, đeo vai…") đạt điểm thấp. Nên chuyển thành câu hỏi về tình huống gặp phải.
+- **Chưa video nào có share.** Hãy thêm lý do để chia sẻ: mẹo hữu ích, so sánh trước/sau, hoặc lời kêu gọi "tag đứa bạn hay làm rối cáp".
+- **Chưa video nào có comment tự nhiên.** Hãy kết reel bằng câu hỏi dễ trả lời, ví dụ "Balo bạn đang có mấy sợi cáp? Comment số nhé".
+- **Giữ hook ngắn, dưới 12 chữ, đúng một ý.** Nói về người dùng ("bạn") thay vì nói về sản phẩm.
