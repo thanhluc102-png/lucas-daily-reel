@@ -1,8 +1,7 @@
-- **Dữ liệu chưa đủ để kết luận:** mọi video chỉ chênh nhau 0–1 reaction, không có share, và comment luôn là 1 (có thể là comment ghim của page). Các gợi ý dưới đây chỉ là xu hướng yếu, cần test thêm.
-- **Ưu tiên hook là câu hỏi chạm nỗi đau hằng ngày, cụ thể, có emoji cảm xúc.** Ví dụ: "Cáp sạc trong balo lại rối nữa rồi? 😩", "Ra ngoài mà phải mang 3 sợi sạc? 😩", "Mưa lất phất, laptop trong balo có ổn không? 🌧️".
-- **Nhóm iPad (ốp/bàn phím 3 trong 1, đế xoay) và phụ kiện gom cáp nhỉnh hơn.** Nên làm thêm nội dung cho nhóm này, nhấn vào công dụng mở rộng, ví dụ "iPad không chỉ để xem phim".
-- **Hạn chế hook nặng thông số hoặc chất liệu** (số W, độ trễ phím gaming, "nhìn như vải mà là kim loại", "khối vuông mở ra ba đế sạc"). Chúng đều chỉ đạt điểm sàn.
-- **Hook mô tả thao tác hay kiểu đeo** ("ấn một cái vặn một cái", "đeo chéo, đeo vai…") đạt điểm thấp. Nên chuyển thành câu hỏi về tình huống gặp phải.
-- **Chưa video nào có share.** Hãy thêm lý do để chia sẻ: mẹo hữu ích, so sánh trước/sau, hoặc lời kêu gọi "tag đứa bạn hay làm rối cáp".
-- **Chưa video nào có comment tự nhiên.** Hãy kết reel bằng câu hỏi dễ trả lời, ví dụ "Balo bạn đang có mấy sợi cáp? Comment số nhé".
-- **Giữ hook ngắn, dưới 12 chữ, đúng một ý.** Nói về người dùng ("bạn") thay vì nói về sản phẩm.
+- Dữ liệu còn rất mỏng (Score chỉ 3–4, chưa có share, mỗi bài đúng 1 comment), nên các nhận định dưới đây chỉ là xu hướng nhẹ để thử tiếp, chưa phải quy luật.
+- Ưu tiên hook dạng câu hỏi chạm nỗi đau đời thường kèm emoji: 4/9 bài loại này đạt điểm 4, so với 2/11 ở hook khẳng định. Ví dụ: "Cáp sạc trong balo lại rối nữa rồi? 😩", "Ra ngoài mà phải mang 3 sợi sạc? 😩".
+- Nhóm phụ kiện iPad (ốp/bàn phím 3 trong 1, đế xoay, gợi ý "iPad chỉ để xem phim?") nhỉnh nhất (3/4 bài đạt điểm 4), nên tăng tần suất.
+- Hook nêu lợi ích cụ thể, dễ hình dung ("Vỏ, chân đế, bàn phím: 3 trong 1", "xoay đế dọc/ngang") hiệu quả hơn hook mô tả cấu tạo hay chất liệu ("Nhìn như vải mà là kim loại", "Ấn một cái, vặn một cái").
+- Hạn chế hook liệt kê thông số hoặc đố vui kỹ thuật (số W, số cổng hub, kiểu đeo túi); nhóm này đều chỉ đạt điểm tối thiểu.
+- Tránh lặp gần nguyên văn một hook cũ (ví dụ "Đầu giường bạn có mấy sợi cáp/dây sạc?" dùng 2 lần, cả hai đều điểm thấp).
+- Chưa bài nào có share, nên mỗi reel cần thêm lời kêu gọi chia sẻ cụ thể, như "Tag đứa bạn hay làm rối dây sạc" hoặc "Gửi cho người sắp đi công tác", và câu hỏi mở cuối video để kéo bình luận thật.
