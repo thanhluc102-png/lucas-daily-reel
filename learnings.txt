@@ -1,7 +1,8 @@
-- Dữ liệu còn rất mỏng (Score chỉ 3–4, chưa có share, mỗi bài đúng 1 comment), nên các nhận định dưới đây chỉ là xu hướng nhẹ để thử tiếp, chưa phải quy luật.
-- Ưu tiên hook dạng câu hỏi chạm nỗi đau đời thường kèm emoji: 4/9 bài loại này đạt điểm 4, so với 2/11 ở hook khẳng định. Ví dụ: "Cáp sạc trong balo lại rối nữa rồi? 😩", "Ra ngoài mà phải mang 3 sợi sạc? 😩".
-- Nhóm phụ kiện iPad (ốp/bàn phím 3 trong 1, đế xoay, gợi ý "iPad chỉ để xem phim?") nhỉnh nhất (3/4 bài đạt điểm 4), nên tăng tần suất.
-- Hook nêu lợi ích cụ thể, dễ hình dung ("Vỏ, chân đế, bàn phím: 3 trong 1", "xoay đế dọc/ngang") hiệu quả hơn hook mô tả cấu tạo hay chất liệu ("Nhìn như vải mà là kim loại", "Ấn một cái, vặn một cái").
-- Hạn chế hook liệt kê thông số hoặc đố vui kỹ thuật (số W, số cổng hub, kiểu đeo túi); nhóm này đều chỉ đạt điểm tối thiểu.
-- Tránh lặp gần nguyên văn một hook cũ (ví dụ "Đầu giường bạn có mấy sợi cáp/dây sạc?" dùng 2 lần, cả hai đều điểm thấp).
-- Chưa bài nào có share, nên mỗi reel cần thêm lời kêu gọi chia sẻ cụ thể, như "Tag đứa bạn hay làm rối dây sạc" hoặc "Gửi cho người sắp đi công tác", và câu hỏi mở cuối video để kéo bình luận thật.
+- Dữ liệu quá mỏng (Score chỉ 3–4, mọi bài đúng 1 comment, 0 share), nên chênh lệch gần như là nhiễu. Coi các gợi ý dưới đây là giả thuyết để test, chưa phải quy luật.
+- Ưu tiên hook chạm nỗi đau "dây cáp bừa bộn/rối/phải mang nhiều sợi" (đầu giường, balo, ra ngoài). Nhóm này lặp lại nhiều lần đạt 4 điểm.
+- Ưu tiên chủ đề iPad: combo 3 trong 1, đế xoay dọc/ngang, câu khơi gợi "iPad chỉ để xem phim?". Đây là nhóm sản phẩm có tỉ lệ đạt 4 điểm cao nhất.
+- Dùng hook dạng câu hỏi hoặc thử thách người xem tự làm ("Thử đếm xem…", "Bạn đang có mấy sợi…?"), và chốt bằng một lời kêu gọi comment cụ thể (ví dụ: comment số đếm được) để kéo tương tác thật.
+- Tránh hook chỉ mô tả tính năng khô ("Ấn một cái, vặn một cái…", "Đeo chéo, đeo vai…", "Nhìn như vải mà là kim loại"). Nhóm này đều chỉ đạt 3 điểm.
+- Hạn chế góc túi/balo công tác, bàn phím–chuột, bút viết iPad, pin sạc MacBook. Các góc này đều chỉ đạt 3 điểm, nếu dùng thì đổi sang hook nỗi đau đời thường.
+- Chưa bài nào có share, nên cần thử nội dung đáng lưu/gửi bạn bè: mẹo dọn bàn/đầu giường, so sánh trước–sau, "tag người hay quên sạc".
+- Mỗi reel chỉ một ý, hook dưới 12 chữ, kèm 1 emoji liên quan (🔌😩🤔).
