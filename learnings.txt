@@ -1,8 +1,8 @@
-- Dữ liệu quá mỏng (Score chỉ 3–4, mọi bài đúng 1 comment, 0 share), nên chênh lệch gần như là nhiễu. Coi các gợi ý dưới đây là giả thuyết để test, chưa phải quy luật.
-- Ưu tiên hook chạm nỗi đau "dây cáp bừa bộn/rối/phải mang nhiều sợi" (đầu giường, balo, ra ngoài). Nhóm này lặp lại nhiều lần đạt 4 điểm.
-- Ưu tiên chủ đề iPad: combo 3 trong 1, đế xoay dọc/ngang, câu khơi gợi "iPad chỉ để xem phim?". Đây là nhóm sản phẩm có tỉ lệ đạt 4 điểm cao nhất.
-- Dùng hook dạng câu hỏi hoặc thử thách người xem tự làm ("Thử đếm xem…", "Bạn đang có mấy sợi…?"), và chốt bằng một lời kêu gọi comment cụ thể (ví dụ: comment số đếm được) để kéo tương tác thật.
-- Tránh hook chỉ mô tả tính năng khô ("Ấn một cái, vặn một cái…", "Đeo chéo, đeo vai…", "Nhìn như vải mà là kim loại"). Nhóm này đều chỉ đạt 3 điểm.
-- Hạn chế góc túi/balo công tác, bàn phím–chuột, bút viết iPad, pin sạc MacBook. Các góc này đều chỉ đạt 3 điểm, nếu dùng thì đổi sang hook nỗi đau đời thường.
-- Chưa bài nào có share, nên cần thử nội dung đáng lưu/gửi bạn bè: mẹo dọn bàn/đầu giường, so sánh trước–sau, "tag người hay quên sạc".
-- Mỗi reel chỉ một ý, hook dưới 12 chữ, kèm 1 emoji liên quan (🔌😩🤔).
+- Dữ liệu còn rất mỏng: mọi reel đều chỉ có 1 comment, 0 share, chênh lệch chỉ 0–1 reaction. Coi các quy tắc dưới đây là giả thuyết cần thử tiếp, chưa phải kết luận chắc chắn.
+- Ưu tiên hook chạm nỗi khổ quen thuộc về dây và sạc: dây rối, mang nhiều sợi sạc, đầu giường lắm dây. Nhóm sạc/cáp/pin/hub đang nhỉnh nhất.
+- Dùng hook có con số hoặc thử thách người xem đếm, đoán, ví dụ "có bao nhiêu cổng?", "mấy sợi dây?", "sạc 2 MacBook?". Kiểu này dễ kéo người xem trả lời.
+- Hook về cách dùng iPad cũng ổn, ví dụ "iPad chỉ để xem phim?" hoặc xoay đế dọc/ngang. Nên nhấn vào việc người xem dùng thiết bị chưa hết công năng.
+- Hạn chế hook chỉ mô tả tính năng hoặc chất liệu, như "đeo chéo, đeo vai…", "nhìn như vải mà là kim loại", "ấn một cái là lắp xong". Kiểu này chưa tạo được phản ứng.
+- Hạn chế hook nỗi lo chung chung về balo hoặc laptop (mưa, lục đồ, laptop 16 inch). Kiểu này chưa tạo được phản ứng dù có emoji.
+- Emoji không tạo khác biệt rõ, nên chỉ dùng tối đa 1 emoji. Hãy dồn sức vào câu hỏi cụ thể, dễ trả lời ngay.
+- Share đang bằng 0 nên cần thêm lý do để chia sẻ: nhắc "tag người hay làm rối dây", "gửi cho đứa bạn hay đi công tác", hoặc kết bằng một câu hỏi để người xem trả lời trong comment.
