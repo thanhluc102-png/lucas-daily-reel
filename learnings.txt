@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng: mọi reel đều chỉ có 1 comment, 0 share, chênh lệch chỉ 0–1 reaction. Coi các quy tắc dưới đây là giả thuyết cần thử tiếp, chưa phải kết luận chắc chắn.
-- Ưu tiên hook chạm nỗi khổ quen thuộc về dây và sạc: dây rối, mang nhiều sợi sạc, đầu giường lắm dây. Nhóm sạc/cáp/pin/hub đang nhỉnh nhất.
-- Dùng hook có con số hoặc thử thách người xem đếm, đoán, ví dụ "có bao nhiêu cổng?", "mấy sợi dây?", "sạc 2 MacBook?". Kiểu này dễ kéo người xem trả lời.
-- Hook về cách dùng iPad cũng ổn, ví dụ "iPad chỉ để xem phim?" hoặc xoay đế dọc/ngang. Nên nhấn vào việc người xem dùng thiết bị chưa hết công năng.
-- Hạn chế hook chỉ mô tả tính năng hoặc chất liệu, như "đeo chéo, đeo vai…", "nhìn như vải mà là kim loại", "ấn một cái là lắp xong". Kiểu này chưa tạo được phản ứng.
-- Hạn chế hook nỗi lo chung chung về balo hoặc laptop (mưa, lục đồ, laptop 16 inch). Kiểu này chưa tạo được phản ứng dù có emoji.
-- Emoji không tạo khác biệt rõ, nên chỉ dùng tối đa 1 emoji. Hãy dồn sức vào câu hỏi cụ thể, dễ trả lời ngay.
-- Share đang bằng 0 nên cần thêm lý do để chia sẻ: nhắc "tag người hay làm rối dây", "gửi cho đứa bạn hay đi công tác", hoặc kết bằng một câu hỏi để người xem trả lời trong comment.
+- Dữ liệu còn rất mỏng: mọi reel đều chỉ 1 comment, 0 share, chênh lệch chỉ 0–1 reaction. Coi các quy tắc dưới đây là giả thuyết để thử, chưa phải kết luận chắc chắn.
+- Ưu tiên nhóm sạc/cáp (cáp, sạc đa năng, pin dự phòng, hub). Nhóm này chiếm 5/6 reel điểm cao nhất, vì gắn với nỗi phiền hằng ngày ai cũng có.
+- Hook nên là câu hỏi cụ thể, đếm được, hỏi thẳng người xem, ví dụ: "Đầu giường bạn có mấy sợi dây sạc?", "Thử đếm xem hub này có bao nhiêu cổng?". Kiểu này dễ kéo người xem trả lời bằng comment.
+- Dùng tuyên bố gây bất ngờ kèm xác nhận, ví dụ: "Một cục pin sạc cùng lúc hai MacBook? Có thật 🔋". Con số hoặc năng lực vượt kỳ vọng giúp giữ chân người xem.
+- Nỗi đau phải là cảnh quen thuộc trong đời sống (cáp rối trong balo, mang 3 sợi sạc), tránh kiểu giả định xa như "mưa bất chợt" hay "laptop 16 inch có yên tâm không".
+- Hạn chế hook chỉ mô tả tính năng hoặc chất liệu ("Đeo chéo, đeo vai…", "Nhìn như vải mà là kim loại", "Ấn một cái, vặn một cái"). Ngoại lệ là khi có thao tác trực quan như "xoay đế dọc/ngang".
+- Nhóm balo, túi, ốp, bao iPad đang kém nhất. Nếu làm, hãy chuyển sang hook câu hỏi đếm được hoặc thử thách người xem thay vì kể tính năng.
+- Mọi reel đều 0 share, nên cuối mỗi reel hãy thêm CTA kích share/tag, ví dụ: "Tag đứa bạn có ổ dây sạc rối nhất", "Gửi cho người hay quên sạc".
