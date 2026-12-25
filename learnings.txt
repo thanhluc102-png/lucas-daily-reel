@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng: mọi reel đều chỉ 1 comment, 0 share, chênh lệch chỉ 0–1 reaction. Coi các quy tắc dưới đây là giả thuyết để thử, chưa phải kết luận chắc chắn.
-- Ưu tiên nhóm sạc/cáp (cáp, sạc đa năng, pin dự phòng, hub). Nhóm này chiếm 5/6 reel điểm cao nhất, vì gắn với nỗi phiền hằng ngày ai cũng có.
-- Hook nên là câu hỏi cụ thể, đếm được, hỏi thẳng người xem, ví dụ: "Đầu giường bạn có mấy sợi dây sạc?", "Thử đếm xem hub này có bao nhiêu cổng?". Kiểu này dễ kéo người xem trả lời bằng comment.
-- Dùng tuyên bố gây bất ngờ kèm xác nhận, ví dụ: "Một cục pin sạc cùng lúc hai MacBook? Có thật 🔋". Con số hoặc năng lực vượt kỳ vọng giúp giữ chân người xem.
-- Nỗi đau phải là cảnh quen thuộc trong đời sống (cáp rối trong balo, mang 3 sợi sạc), tránh kiểu giả định xa như "mưa bất chợt" hay "laptop 16 inch có yên tâm không".
-- Hạn chế hook chỉ mô tả tính năng hoặc chất liệu ("Đeo chéo, đeo vai…", "Nhìn như vải mà là kim loại", "Ấn một cái, vặn một cái"). Ngoại lệ là khi có thao tác trực quan như "xoay đế dọc/ngang".
-- Nhóm balo, túi, ốp, bao iPad đang kém nhất. Nếu làm, hãy chuyển sang hook câu hỏi đếm được hoặc thử thách người xem thay vì kể tính năng.
-- Mọi reel đều 0 share, nên cuối mỗi reel hãy thêm CTA kích share/tag, ví dụ: "Tag đứa bạn có ổ dây sạc rối nhất", "Gửi cho người hay quên sạc".
+- Dữ liệu gần như đồng đều (mọi video đều 1 comment, chỉ chênh tối đa 1 reaction, 0 share), nên các kết luận dưới đây chỉ là xu hướng yếu, cần test thêm.
+- Ưu tiên chủ đề "dây sạc rối, mang nhiều cáp, nhiều thiết bị cần sạc" (hub, sạc đa năng, pin dung lượng lớn), vì nhóm này đạt điểm cao nhất (4).
+- Mở bằng câu hỏi chạm vào đời sống cá nhân, buộc người xem tự liên hệ hoặc tự đếm, ví dụ "Đầu giường bạn đang có mấy sợi dây sạc?" hay "Thử đếm xem hub này có bao nhiêu cổng?".
+- Dùng tuyên bố gây bất ngờ kèm xác nhận, ví dụ "…? Có thật 🔋", để kích thích tò mò.
+- Tránh hook chỉ mô tả thao tác hoặc tính năng khô khan ("Ấn một cái, vặn một cái…", "Thả máy vào là khoá…"), vì nhóm này đều chỉ đạt điểm 3.
+- Tránh hook nặng thông số kỹ thuật (240W, 16 inch) và chủ đề balo, túi chống sốc, chống nước, ốp, vì nhóm này tương tác thấp.
+- Chưa video nào có share, nên cần thêm CTA rõ ràng như "Tag đứa bạn hay quên sạc", "Lưu lại kẻo quên" và đặt câu hỏi cuối video để kéo comment thật.
+- Giữ hook ngắn dưới 12 từ, đặt 1 emoji ở cuối, tập trung vào nỗi khó chịu trước rồi mới nói đến giải pháp.
