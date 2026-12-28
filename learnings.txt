@@ -1,8 +1,8 @@
-- **Dữ liệu còn rất mỏng:** điểm chỉ dao động 3–9, và mọi video đều đúng 1 comment (có thể là comment tự động hoặc của page). Coi các xu hướng dưới đây là giả thuyết để test tiếp, chưa phải kết luận chắc chắn.
-- **Ưu tiên hook là câu hỏi gắn tình huống đời thường, cụ thể và có rủi ro.** Ví dụ tốt nhất: "Mưa bất chợt giữa đường, laptop trong balo có sao không? 🌧️" là video duy nhất có share (Score 9). Nỗi lo bảo vệ đồ đắt tiền dễ khiến người xem gửi cho bạn bè.
-- **Nhồi con số hoặc thông số vào hook:** 240W, 3 sợi sạc, hai MacBook, "đếm xem bao nhiêu cổng". Nhóm này đạt 4–5 điểm, cao hơn mặt bằng 3 điểm.
-- **Ưu tiên nhóm sạc/nguồn:** cáp, pin dự phòng, hub, sạc đầu giường. Đây là nhóm có tương tác nhỉnh nhất. Phụ kiện iPad, ốp lưng và balo đựng đồ chỉ đứng yên ở 3 điểm.
-- **Tránh hook kiểu mô tả tính năng khô khan.** Ví dụ: "Ấn một cái, vặn một cái…", "Một giá đỡ, giữ được hai điện thoại…", "Vừa là bao iPad, vừa là bàn phím…", "Nhìn thì như vải…". Nhóm này đều chỉ 3 điểm, không ai react.
-- **Viết hook ở ngôi "bạn", hỏi thẳng vào thói quen người xem.** Ví dụ: "Đầu giường bạn đang có mấy sợi dây?". Hạn chế than phiền chung chung như "cồng kềnh, lằng nhằng".
-- **Cùng một chủ đề, chi tiết hóa bối cảnh sẽ tăng sức hút.** Thêm "giữa đường" vào hook mưa giúp điểm tăng từ 3 lên 9. Nên test 2–3 biến thể hook cho mỗi sản phẩm mạnh.
-- **Kết reel bằng lời kêu gọi share hoặc tag cụ thể,** ví dụ "Gửi cho đứa bạn hay đi mưa không mang áo", để khai thác chỉ số Share có trọng số cao nhất.
+- Dữ liệu còn rất mỏng: mọi reel đều có đúng 1 comment (nhiều khả năng do page tự comment), reactions chỉ 0–2 và chỉ 1 share. Chênh lệch có thể chỉ là ngẫu nhiên, nên coi các ý dưới đây là giả thuyết để A/B test, chưa phải quy luật chắc chắn.
+- Ưu tiên hook "rủi ro bảo vệ đồ đắt tiền" theo tình huống cụ thể, ví dụ "Mưa bất chợt giữa đường, laptop trong balo có sao không? 🌧️". Đây là reel duy nhất có share (Score 9), vì người xem muốn gửi cảnh báo cho bạn bè.
+- Đưa con số hoặc thông số cụ thể vào hook (240W, 3 sợi sạc, 2 MacBook, mấy sợi dây). Kiểu này đạt 4–5 điểm, cao hơn mức nền 3.
+- Dùng câu hỏi bắt người xem tự liên hệ hoặc tự đếm, như "Đầu giường bạn đang có mấy sợi dây?" hay "Thử đếm xem hub có bao nhiêu cổng?". Câu hỏi nên dễ trả lời ngay trong comment.
+- Tránh hook chỉ mô tả tính năng khô khan, như "Một khối vuông, mở ra là ba đế sạc!", "Thả máy vào là khoá…", "Nhìn thì như vải…". Nhóm này đa số chỉ đạt mức nền 3.
+- Tránh pain point chung chung, ít cảm xúc, như balo lục tung, ốp ngả vàng, viết trơn tuột. Nếu dùng thì gắn thêm hậu quả cụ thể hoặc con số.
+- Nhóm sản phẩm sạc/cáp/hub/pin và nhóm chống nước bảo vệ laptop nhỉnh hơn. Nên ưu tiên, nhưng phải đi kèm hook có số liệu hoặc yếu tố rủi ro.
+- Kết reel bằng CTA kích thích share/tag, ví dụ "Tag đứa hay quên mang sạc" hay "Gửi cho người hay đi mưa". Share được tính nặng nhất trong Score nhưng gần như chưa có.
