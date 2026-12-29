@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng: mọi reel đều có đúng 1 comment (nhiều khả năng do page tự comment), reactions chỉ 0–2 và chỉ 1 share. Chênh lệch có thể chỉ là ngẫu nhiên, nên coi các ý dưới đây là giả thuyết để A/B test, chưa phải quy luật chắc chắn.
-- Ưu tiên hook "rủi ro bảo vệ đồ đắt tiền" theo tình huống cụ thể, ví dụ "Mưa bất chợt giữa đường, laptop trong balo có sao không? 🌧️". Đây là reel duy nhất có share (Score 9), vì người xem muốn gửi cảnh báo cho bạn bè.
-- Đưa con số hoặc thông số cụ thể vào hook (240W, 3 sợi sạc, 2 MacBook, mấy sợi dây). Kiểu này đạt 4–5 điểm, cao hơn mức nền 3.
-- Dùng câu hỏi bắt người xem tự liên hệ hoặc tự đếm, như "Đầu giường bạn đang có mấy sợi dây?" hay "Thử đếm xem hub có bao nhiêu cổng?". Câu hỏi nên dễ trả lời ngay trong comment.
-- Tránh hook chỉ mô tả tính năng khô khan, như "Một khối vuông, mở ra là ba đế sạc!", "Thả máy vào là khoá…", "Nhìn thì như vải…". Nhóm này đa số chỉ đạt mức nền 3.
-- Tránh pain point chung chung, ít cảm xúc, như balo lục tung, ốp ngả vàng, viết trơn tuột. Nếu dùng thì gắn thêm hậu quả cụ thể hoặc con số.
-- Nhóm sản phẩm sạc/cáp/hub/pin và nhóm chống nước bảo vệ laptop nhỉnh hơn. Nên ưu tiên, nhưng phải đi kèm hook có số liệu hoặc yếu tố rủi ro.
-- Kết reel bằng CTA kích thích share/tag, ví dụ "Tag đứa hay quên mang sạc" hay "Gửi cho người hay đi mưa". Share được tính nặng nhất trong Score nhưng gần như chưa có.
+- Dữ liệu còn quá mỏng (Score chỉ 3–9, mỗi video đúng 1 comment, gần như 0 share), nên mọi kết luận chỉ là giả thuyết cần test tiếp, không phải quy luật chắc chắn.
+- Ưu tiên hook dạng câu hỏi chạm nỗi đau thường ngày, gắn với con số cụ thể ("mấy sợi dây sạc?", "3 sợi sạc?", "đủ 240W không?"). Nhóm này đạt 4–5 điểm, nhỉnh hơn mặt bằng.
+- Đưa thông số hoặc con số gây tò mò vào hook (240W, hai MacBook, đếm cổng hub) để kích thích người xem kiểm tra lại đồ của mình và bình luận.
+- Chủ đề "laptop gặp mưa trong balo" là video duy nhất có share (Score 9). Nên làm tiếp kịch huống rủi ro, bảo vệ đồ đắt tiền, nhưng cần test lại vì một phiên bản gần giống chỉ được 3 điểm.
+- Hạn chế hook khẳng định tính năng kết thúc bằng dấu "!" ("Một khối vuông, mở ra là ba đế sạc!", "Thả máy vào là khoá…"). Kiểu này gần như luôn chỉ 3 điểm.
+- Tránh hook than phiền chung chung, không có con số hay tình huống cụ thể ("Pin dự phòng cồng kềnh…", "Đi công tác mà phải kè thêm vali?").
+- Kết video bằng câu hỏi hoặc lời kêu gọi share rõ ràng (ví dụ "Tag đứa bạn hay quên sạc", "Gửi cho người hay đi công tác") vì share đang gần như bằng 0.
+- Nhóm sản phẩm đáng ưu tiên: sạc, cáp, hub, pin (nhóm "dây nhợ, công suất") và balo chống nước. Ốp, bao iPad, giá đỡ tạm xếp sau.
