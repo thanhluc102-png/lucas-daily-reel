@@ -1,8 +1,8 @@
-- Dữ liệu còn quá mỏng (Score chỉ 3–9, mỗi video đúng 1 comment, gần như 0 share), nên mọi kết luận chỉ là giả thuyết cần test tiếp, không phải quy luật chắc chắn.
-- Ưu tiên hook dạng câu hỏi chạm nỗi đau thường ngày, gắn với con số cụ thể ("mấy sợi dây sạc?", "3 sợi sạc?", "đủ 240W không?"). Nhóm này đạt 4–5 điểm, nhỉnh hơn mặt bằng.
-- Đưa thông số hoặc con số gây tò mò vào hook (240W, hai MacBook, đếm cổng hub) để kích thích người xem kiểm tra lại đồ của mình và bình luận.
-- Chủ đề "laptop gặp mưa trong balo" là video duy nhất có share (Score 9). Nên làm tiếp kịch huống rủi ro, bảo vệ đồ đắt tiền, nhưng cần test lại vì một phiên bản gần giống chỉ được 3 điểm.
-- Hạn chế hook khẳng định tính năng kết thúc bằng dấu "!" ("Một khối vuông, mở ra là ba đế sạc!", "Thả máy vào là khoá…"). Kiểu này gần như luôn chỉ 3 điểm.
-- Tránh hook than phiền chung chung, không có con số hay tình huống cụ thể ("Pin dự phòng cồng kềnh…", "Đi công tác mà phải kè thêm vali?").
-- Kết video bằng câu hỏi hoặc lời kêu gọi share rõ ràng (ví dụ "Tag đứa bạn hay quên sạc", "Gửi cho người hay đi công tác") vì share đang gần như bằng 0.
-- Nhóm sản phẩm đáng ưu tiên: sạc, cáp, hub, pin (nhóm "dây nhợ, công suất") và balo chống nước. Ốp, bao iPad, giá đỡ tạm xếp sau.
+- Dữ liệu còn rất mỏng (hầu hết chỉ 0–2 reaction, 1 comment, 1 share duy nhất), nên các quy tắc dưới đây chỉ là xu hướng tạm thời, cần tiếp tục A/B test.
+- Ưu tiên hook dạng câu hỏi gắn với tình huống đời thường cụ thể, có địa điểm hoặc khoảnh khắc rõ ràng (ví dụ "Mưa bất chợt giữa đường, laptop trong balo có sao không? 🌧️" là bài duy nhất có share, Score=9).
+- Hook mời người xem tự đếm hoặc tự kiểm tra cho kết quả khá: "Đầu giường bạn đang có mấy sợi dây sạc?", "Thử đếm xem hub này có bao nhiêu cổng?", "Cáp của bạn có đủ 240W không?".
+- Nhóm sạc, cáp, hub, pin dự phòng có tương tác nhỉnh hơn. Nên ưu tiên nhóm này và nhấn vào thông số "khó tin" kèm xác nhận, như "sạc cùng lúc hai MacBook? Có thật", "240W".
+- Tránh hook chỉ mô tả tính năng hoặc cấu tạo kiểu khẳng định ("Một khối vuông, mở ra là…", "Một giá đỡ giữ hai điện thoại", "Vừa là… vừa là…", "Thả vào là khoá…", "Nhìn như vải mà là kim loại"). Nhóm này đều chỉ đạt Score 3.
+- Tránh than phiền chung chung, thiếu bối cảnh ("Pin dự phòng cồng kềnh…", "Ra đường quên cáp…", "Ốp ngả vàng…"). Nếu dùng nỗi đau, hãy biến nó thành câu hỏi hướng thẳng vào người xem ("bạn", "của bạn").
+- Viết ngắn, dưới 12 chữ, kèm 1 emoji đúng ngữ cảnh ở cuối câu. Thêm lời kêu gọi chia sẻ hoặc tag bạn bè có cùng tình huống để kéo share, vì share hiện gần như bằng 0.
+- Không nhắc lại đúng một hook đã dùng. Hãy viết biến thể cụ thể hơn: thêm thời điểm hoặc địa điểm, đổi góc nhìn.
