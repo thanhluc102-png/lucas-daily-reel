@@ -1,8 +1,8 @@
-- Dữ liệu còn rất mỏng (hầu hết chỉ 0–2 reaction, 1 comment, 1 share duy nhất), nên các quy tắc dưới đây chỉ là xu hướng tạm thời, cần tiếp tục A/B test.
-- Ưu tiên hook dạng câu hỏi gắn với tình huống đời thường cụ thể, có địa điểm hoặc khoảnh khắc rõ ràng (ví dụ "Mưa bất chợt giữa đường, laptop trong balo có sao không? 🌧️" là bài duy nhất có share, Score=9).
-- Hook mời người xem tự đếm hoặc tự kiểm tra cho kết quả khá: "Đầu giường bạn đang có mấy sợi dây sạc?", "Thử đếm xem hub này có bao nhiêu cổng?", "Cáp của bạn có đủ 240W không?".
-- Nhóm sạc, cáp, hub, pin dự phòng có tương tác nhỉnh hơn. Nên ưu tiên nhóm này và nhấn vào thông số "khó tin" kèm xác nhận, như "sạc cùng lúc hai MacBook? Có thật", "240W".
-- Tránh hook chỉ mô tả tính năng hoặc cấu tạo kiểu khẳng định ("Một khối vuông, mở ra là…", "Một giá đỡ giữ hai điện thoại", "Vừa là… vừa là…", "Thả vào là khoá…", "Nhìn như vải mà là kim loại"). Nhóm này đều chỉ đạt Score 3.
-- Tránh than phiền chung chung, thiếu bối cảnh ("Pin dự phòng cồng kềnh…", "Ra đường quên cáp…", "Ốp ngả vàng…"). Nếu dùng nỗi đau, hãy biến nó thành câu hỏi hướng thẳng vào người xem ("bạn", "của bạn").
-- Viết ngắn, dưới 12 chữ, kèm 1 emoji đúng ngữ cảnh ở cuối câu. Thêm lời kêu gọi chia sẻ hoặc tag bạn bè có cùng tình huống để kéo share, vì share hiện gần như bằng 0.
-- Không nhắc lại đúng một hook đã dùng. Hãy viết biến thể cụ thể hơn: thêm thời điểm hoặc địa điểm, đổi góc nhìn.
+- **Dữ liệu còn rất mỏng.** Mọi video đều có đúng 1 comment và gần như 0 share, nên chênh lệch điểm chủ yếu là nhiễu. Chỉ coi các xu hướng dưới đây là giả thuyết để thử tiếp, chưa phải quy luật.
+- **Ưu tiên hook dạng câu hỏi chạm nỗi đau thật, cụ thể.** Ví dụ: mưa ướt laptop, đầu giường rối dây, quên cáp. Video duy nhất có share (score 9) là "Mưa bất chợt giữa đường, laptop trong balo có sao không? 🌧️".
+- **Hook có con số hoặc thông số kỹ thuật** (240W, "mấy sợi dây", "bao nhiêu cổng", "hai MacBook") thường đạt score 4-5, cao hơn mặt bằng. Nên đưa số cụ thể vào câu đầu.
+- **Câu hỏi nên mời người xem tự kiểm tra hoặc đếm** ("Thử đếm xem…", "Đầu giường bạn đang có mấy sợi dây sạc?"). Kiểu này dễ kéo reaction và comment trả lời.
+- **Tránh hook chỉ mô tả tính năng khô khan**, kiểu "Một khối vuông, mở ra là ba đế sạc!", "Một giá đỡ, giữ được hai điện thoại cùng lúc!", "Thả máy vào là khoá, nhấc lên là nhả!". Nhóm này hầu hết chỉ đạt score 3.
+- **Nhóm sản phẩm nhỉnh hơn:** sạc/cáp công suất cao, hub nhiều cổng, pin dự phòng mạnh, balo chống nước/đi công tác. Nhóm yếu hơn: ốp lưng, giá đỡ, phụ kiện viết iPad.
+- **Cuối caption nên có câu kêu gọi share cụ thể**, ví dụ "Tag đứa bạn hay quên cáp". Share đang gần như bằng 0 mà lại có trọng số cao nhất trong công thức điểm.
+- **Mỗi hook nên thử 2-3 biến thể** (cùng nỗi đau, khác cách viết) để có dữ liệu đối chứng. Hai hook "mưa laptop" gần giống nhau mà ra score 9 và 3, cho thấy cần thêm mẫu mới kết luận được.
