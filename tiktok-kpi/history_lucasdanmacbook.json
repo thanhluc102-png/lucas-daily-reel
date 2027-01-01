@@ -99,5 +99,28 @@
       "bonus": 414340,
       "payout": 2414340
     }
+  },
+  {
+    "date": "2027-01-01",
+    "follower": 5367,
+    "heart": 235000,
+    "videoCount": 468,
+    "score": 42.5,
+    "payout": 2424716,
+    "note": null,
+    "detail": {
+      "growthPct": 1.65,
+      "videosThis": 46,
+      "heartsThis": 5100,
+      "baselineHearts": 13500,
+      "score1": 58.2,
+      "score2": 100,
+      "score3": 0,
+      "totalScore": 42.5,
+      "violation": false,
+      "base": 2000000,
+      "bonus": 424716,
+      "payout": 2424716
+    }
   }
 ]
