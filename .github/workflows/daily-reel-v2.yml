@@ -87,7 +87,8 @@ jobs:
           key: whisper-large-v3-v1
 
       - name: Cài faster-whisper & pillow
-        run: pip install faster-whisper pillow
+        # Giữ av dưới 19: bản 19.2.0 (1/1/2027) bỏ tuỳ chọn metadata_errors mà faster-whisper 1.2.1 còn dùng.
+        run: pip install faster-whisper "av<19" pillow
 
       - name: Cài dependency Node
         run: npm ci || npm install
