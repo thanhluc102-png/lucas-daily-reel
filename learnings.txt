@@ -1,8 +1,8 @@
-- **Dữ liệu còn rất mỏng.** Mọi video đều có đúng 1 comment và gần như 0 share, nên chênh lệch điểm chủ yếu là nhiễu. Chỉ coi các xu hướng dưới đây là giả thuyết để thử tiếp, chưa phải quy luật.
-- **Ưu tiên hook dạng câu hỏi chạm nỗi đau thật, cụ thể.** Ví dụ: mưa ướt laptop, đầu giường rối dây, quên cáp. Video duy nhất có share (score 9) là "Mưa bất chợt giữa đường, laptop trong balo có sao không? 🌧️".
-- **Hook có con số hoặc thông số kỹ thuật** (240W, "mấy sợi dây", "bao nhiêu cổng", "hai MacBook") thường đạt score 4-5, cao hơn mặt bằng. Nên đưa số cụ thể vào câu đầu.
-- **Câu hỏi nên mời người xem tự kiểm tra hoặc đếm** ("Thử đếm xem…", "Đầu giường bạn đang có mấy sợi dây sạc?"). Kiểu này dễ kéo reaction và comment trả lời.
-- **Tránh hook chỉ mô tả tính năng khô khan**, kiểu "Một khối vuông, mở ra là ba đế sạc!", "Một giá đỡ, giữ được hai điện thoại cùng lúc!", "Thả máy vào là khoá, nhấc lên là nhả!". Nhóm này hầu hết chỉ đạt score 3.
-- **Nhóm sản phẩm nhỉnh hơn:** sạc/cáp công suất cao, hub nhiều cổng, pin dự phòng mạnh, balo chống nước/đi công tác. Nhóm yếu hơn: ốp lưng, giá đỡ, phụ kiện viết iPad.
-- **Cuối caption nên có câu kêu gọi share cụ thể**, ví dụ "Tag đứa bạn hay quên cáp". Share đang gần như bằng 0 mà lại có trọng số cao nhất trong công thức điểm.
-- **Mỗi hook nên thử 2-3 biến thể** (cùng nỗi đau, khác cách viết) để có dữ liệu đối chứng. Hai hook "mưa laptop" gần giống nhau mà ra score 9 và 3, cho thấy cần thêm mẫu mới kết luận được.
+- **Ưu tiên hook kể tình huống rủi ro cụ thể đời thường:** mưa bất chợt làm ướt laptop, hết pin giữa chuyến bay. Nhóm này có điểm cao nhất (9 và 6) và là nơi duy nhất có share.
+- **Dùng câu hỏi chạm đúng nỗi lo hoặc sự nghi ngờ của người xem**, ví dụ "có sao không?", "có đủ 240W không?". Câu hỏi khiến người xem tự kiểm tra đồ của mình thì tương tác tốt hơn câu khẳng định.
+- **Nêu thông số hoặc lợi ích "đáng kể lại" ngay trong hook:** 240W, lên máy bay được, sạc hai MacBook. Con số và thông tin thực dụng dễ được lưu và chia sẻ.
+- **Sản phẩm nên ưu tiên:** balo hoặc túi chống nước cho laptop, pin dự phòng mang lên máy bay được, cáp sạc công suất cao. Đây là đồ dân đi làm và đi công tác cần gấp.
+- **Tránh hook chỉ mô tả tính năng trơn:** "Một khối vuông mở ra ba đế sạc", "Một giá đỡ giữ hai điện thoại", "Vừa là bao vừa là bàn phím", "Thả vào là khoá". Nhóm này luôn ở mức thấp nhất (3 điểm).
+- **Tránh than phiền chung chung, thiếu hậu quả cụ thể:** "dây nhợ lằng nhằng", "đầu giường có mấy cục sạc", "ốp ngả vàng". Nên gắn thêm một hậu quả rõ ràng như mất tiền, hỏng máy hay lỡ việc.
+- **Cuối hook nên có một emoji ngữ cảnh** (🌧️, ✈️, ⚡). Kèm một lời kêu gọi share nhẹ, ví dụ "gửi cho đứa hay quên mang áo mưa".
+- **Lưu ý độ tin cậy của dữ liệu:** mẫu rất nhỏ, comment luôn bằng 1 (có thể là comment của page), chênh lệch chủ yếu chỉ 1–2 reaction. Cùng một ý "mưa làm ướt laptop" mà một bản đạt 9 điểm, một bản chỉ 3. Vì vậy nên xem các nhận định trên là giả thuyết, cần A/B test thêm.
